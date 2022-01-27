@@ -30,6 +30,8 @@ The thinking here is that:
 
 **OPEN QUESTION** - out of curiosity, how do the Filecoin and IPFS networks avoid interfering with eachother, by, say, a node that connects to both at the same time by accident?
 
+**OPEN QUESTION** - what does Filecoin actually store in its IPFS network? Is it sealed sectors, or something else? Is IPFS used as a way to specify data that is an input to a Filecoin deal?
+
 --
 
 * [How to set up a dev filecoin network](https://lotus.filecoin.io/docs/developers/developer-network/)
