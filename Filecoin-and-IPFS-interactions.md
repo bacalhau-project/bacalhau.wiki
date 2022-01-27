@@ -14,4 +14,6 @@ The following things are separate but related in the following way:
 
 **OPEN QUESTION** - when specifying, say, a list of CIDs for a Bacalhau job to run on, would we expect to be able to specify CIDs in the IPFS network, or the Filecoin network? In the latter case, they would be sealed, and need to be unsealed. Assuming we specify the CIDs as IPLD addresses, can IPLD reference files in the Filecoin network?
 
-**OPEN QUESTION** - how can we play with a Filecoin network without spending actual FIL? Can one set up a dev instance of Filecoin to play with?
+--
+
+* [How to set up a dev filecoin network](https://lotus.filecoin.io/docs/developers/developer-network/)
