@@ -1,4 +1,4 @@
-To avoid confusion the following things are separate concepts related in the following way:
+The following things are separate but related in the following way:
 
 * the ipfs codebase
 * the filecoin codebase <- assumes a Filecoin-configured IPFS node is running locally ([code](https://github.com/filecoin-project/lotus/blob/d7076778e2666e88f2855bd83569142768120185/node/modules/ipfs.go) [“all Filecoin nodes are IPFS nodes under the hood”](https://docs.filecoin.io/about-filecoin/ipfs-and-filecoin/))
