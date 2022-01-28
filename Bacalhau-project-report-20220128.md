@@ -10,7 +10,7 @@ Overall, this system feels like it will fit together and worth, and we are excit
 
 We developed the existing libp2p based prototype to execute jobs in firecracker and capture traces of the CPU and memory of them. You can imagine here how we can apply signal processing techniques to calculate the similarity between the traces as "fingerprints" to drive the reputation system.
 
-For example, here are three traces of the following job `wget <5 million row csv file>; sed s/Office Supplies/Booze/ -i data.csv` (10 times with 2 second sleeps in between):
+For example, here are three traces of the following job `unzip <5 million row csv file>; sleep 10; sed s/Office Supplies/Booze/ -i data.csv` (5 times with 2 second sleeps in between):
 
 ![boom1-2622846](https://user-images.githubusercontent.com/264658/151593394-7dfd52aa-777a-45d1-9866-cd4e3184788d.png)
 ![boom1-2635569](https://user-images.githubusercontent.com/264658/151593399-24624ef2-4e65-437f-8923-ccb33dcabfc6.png)
