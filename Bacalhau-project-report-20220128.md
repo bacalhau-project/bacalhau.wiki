@@ -8,4 +8,4 @@ The design has been updated to include:
 
 Overall, this system feels like it will fit together and worth, and we are excited to have a more complete plan.
 
-We developed the existing libp2p based prototype to execute jobs in firecracker and capture traces of the CPU and memory of them. You can imagine here how we can apply signal processing techniques to calculate the similarity between the traces as "fingerprints" to drive the reputation system. Here's the demo:
+We developed the existing libp2p based prototype to execute jobs in firecracker and capture traces of the CPU and memory of them. You can imagine here how we can apply signal processing techniques to calculate the similarity between the traces as "fingerprints" to drive the reputation system.
