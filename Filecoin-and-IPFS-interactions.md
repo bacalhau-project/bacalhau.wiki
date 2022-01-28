@@ -15,6 +15,7 @@ So, when we say IPFS what we mean is libp2p using the bitswap protocol plus a `b
 Filecoin also uses libp2p but on a distinctly different network of peers.  It also extends the list of protocols to use graphSwap (as well as bitSwap) plus a filecoin specific protocol.
 
 OPEN QUESTION: do both IPFS and Filecoin save CAR files to disk
+
 OPEN QUESTION: is an IPFS repo (i.e. on disk storage) compatible with Filecoin?
 
 ---
