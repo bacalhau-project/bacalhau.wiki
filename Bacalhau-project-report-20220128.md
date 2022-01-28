@@ -1,4 +1,4 @@
-Kai and I have made significant progress this week on understanding the landscape (Filecoin & IPFS), and have developed a more complete vision for Bacalhau and an updated prototype to do execution and a first pass on what will drive our reputation system (see below).
+Kai and I have made significant progress this week on understanding the landscape (Filecoin & IPFS), have developed a more complete vision for Bacalhau, and updated our prototype to do execution and a first pass on what will drive our reputation system (see below).
 
 The design has been updated to include:
 
