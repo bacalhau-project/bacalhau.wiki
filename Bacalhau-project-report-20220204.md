@@ -7,4 +7,4 @@ Code is in the `initial-ipfs-integration` branch.
 * The CLI can now output a nice table showing the status of the work on the network
 * When a job completes, the job logs and traces get written back to IPFS
 
-Demo! 
+Demo! https://filecoinproject.slack.com/archives/C02RLM3JHUY/p1643997570084449
