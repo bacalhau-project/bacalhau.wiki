@@ -4,7 +4,7 @@ Code is in the `initial-ipfs-integration` branch.
 
 * The CLI `serve` subcommand now supports a `--start-ipfs-dev-only` which, for development/demo purposes only, starts an isolated IPFS node (and can run multiple such nodes on a single machine)
 * The Firecracker VMs that Bacalhau spins up _also_ run an IPFS server, we do this since IPFS already handles NAT-traversal so the IPFS instance in the VM can efficiently fetch the blocks from the host IPFS instance
-* The CLI can now output a nice table showing the status of the work on the network
+* The CLI has a new `list` subcommand which can output a nice table showing the status of the work on the network
 * When a job completes, the job logs and traces get written back to IPFS
 * Refactored the tracing system so that it runs in the VM
 * Job update system over libp2p
