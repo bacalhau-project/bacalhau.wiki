@@ -5,4 +5,4 @@ Another great week of progress.
 * A new `bacalhau results fetch <job_id>` subcommand to fetch the results to the local node
 * The calculated difference score - it compares the traces to identify outliers (likely lying or errant compute nodes). The traces operate on the CPU and memory data and calculate a series of waypoints and just look at the error between each result and the mean value for CPU and memory usage at each waypoint. A low difference score means that a result is similar to the majority. A high difference score means that the result is likely an outliar. This is a simple initial approach but can be extended with lots of signal processing cleverness we can add later. We also plan to compare syscall fingerprints and output data entropy.
 
-Demo! 
+Demo! https://filecoinproject.slack.com/archives/C02RLM3JHUY/p1644600223304689
