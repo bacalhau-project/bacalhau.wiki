@@ -28,3 +28,6 @@ However, there is quite a bit of thinking in the context of MPC (multi-party com
 # Papers
 - Refereed Delegation of Computation - https://www.cs.tau.ac.il/~canetti/CRR11.pdf
 - Incentivizing Outsourced Computation - http://netecon.seas.harvard.edu/NetEcon08/Papers/Belenkiy_08.pdf
+
+# Guidance
+IPFS's guidance on improving privacy/security - https://docs.ipfs.io/concepts/privacy-and-encryption/#enhancing-your-privacy
