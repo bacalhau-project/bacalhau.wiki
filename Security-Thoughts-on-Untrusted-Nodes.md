@@ -15,7 +15,14 @@ However, there is quite a bit of thinking in the context of MPC (multi-party com
 * Crypten - Privacy Preserving Machine Learning built on PyTorch https://github.com/facebookresearch/CrypTen
 * EMP - Efficient, multi-party computation toolkit - https://github.com/emp-toolkit/emp-tool
 * Honeybadger MPC - HoneyBadgerMPC is a robust MPC-based confidentiality layer for blockchains. https://github.com/initc3/HoneyBadgerMPC
+* JIFF - Secure Javascript for multiparty compute - https://github.com/multiparty/jiff/
+* MOTION - Mixed protocol multi party compute - https://github.com/encryptogroup/MOTION
+* MPyC - multiparty compute in python - https://www.win.tue.nl/~berry/mpyc/
+* Multi-protocol SPDZ - benchmarking for MPC - https://github.com/data61/MP-SPDZ
 * Nucypher - enables proxy re-encryption without access to the private keys and/or plaintext https://www.nucypher.com/
+* Obliv-C - Data oblivious computation with a gcc wrapper - https://oblivc.org/
+* Rosetta - Privacy-preserving framework based on TF - https://github.com/LatticeX-Foundation/Rosetta/
+* Swanky - Rust privacy preserving framework https://github.com/GaloisInc/swanky
 * TF Encrypted - a framework for encrypted machine learning in TensorFlow https://github.com/tf-encrypted/tf-encrypted
 
 # Papers
