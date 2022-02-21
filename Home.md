@@ -133,3 +133,12 @@ Compute-Over-Data == Cod == Bacalhau
 * IPTF - IPFS + TensorFlow (2018) - https://github.com/tesserai/iptf
 * Lurk -> Run queries over Filecoin Sealed Data (no public paper yet)
 * Radix - Nomad based scheduler for  IPFS cluster (only) - high level spec doc https://docs.google.com/document/d/18hdYBmDlvusEOQ-iSNIO_IAEOvJVFL1MyAU_B8hON9Q/edit?usp=sharing
+* Raven Protocol - [https://www.ravenprotocol.com/](https://www.ravenprotocol.com/)
+* Ocean Protocol - [https://oceanprotocol.com/technology/compute-to-data](https://oceanprotocol.com/technology/compute-to-data)
+* Radix - https://radix.bio/
+* Charity Engine - https://www.charityengine.com/
+* Cudos - https://www.cudos.org/
+* Akash - https://akash.network/ 
+* Fission - https://fission.codes/
+* DeSi - https://decentralized.science/
+* Holium - https://holium.org/ 
