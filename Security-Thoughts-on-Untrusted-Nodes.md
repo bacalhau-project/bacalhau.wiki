@@ -28,6 +28,12 @@ However, there is quite a bit of thinking in the context of MPC (multi-party com
 # Papers
 - Refereed Delegation of Computation - https://www.cs.tau.ac.il/~canetti/CRR11.pdf
 - Incentivizing Outsourced Computation - http://netecon.seas.harvard.edu/NetEcon08/Papers/Belenkiy_08.pdf
+- Federated Learning Paradigm (2021-06): [https://arxiv.org/pdf/2009.09338.pdf](https://arxiv.org/pdf/2009.09338.pdf)
+- Integration of blockchain and federated learning for Internet of Things: Recent advances and future challenges (2021-09): [https://www.sciencedirect.com/science/article/pii/S0167404821001796](https://www.sciencedirect.com/science/article/pii/S0167404821001796)
+- Comprehensive survey (2021-10): [https://arxiv.org/abs/2110.02182](https://arxiv.org/abs/2110.02182)
+- Blockchain for federated learning toward secure distributed machine learning systems: a systemic survey - [https://link.springer.com/content/pdf/10.1007/s00500-021-06496-5.pdf](https://link.springer.com/content/pdf/10.1007/s00500-021-06496-5.pdf)
+- Blockchain-based federated learning methodologies in smart environments (2021-11) [https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC8561346/](https://www.ncbi.nlm.nih.gov/labs/pmc/articles/PMC8561346/)
+- PRACTICAL IMPLEMENTATION OF BLOCKCHAIN ENABLED FEDERATED LEARNING (2020-09) [https://udspace.udel.edu/bitstream/handle/19716/27516/Li%2C Wenxuan (Owen).pdf?sequence=1&isAllowed=y](https://udspace.udel.edu/bitstream/handle/19716/27516/Li%2c%20Wenxuan%20%28Owen%29.pdf?sequence=1&isAllowed=y)
 
 # Guidance
 IPFS's guidance on improving privacy/security - https://docs.ipfs.io/concepts/privacy-and-encryption/#enhancing-your-privacy
