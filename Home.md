@@ -142,3 +142,4 @@ Compute-Over-Data == Cod == Bacalhau
 * Fission - https://fission.codes/
 * DeSi - https://decentralized.science/
 * Holium - https://holium.org/ 
+* Cronos - Distributed Job Scheduler on Solana - https://www.cronos.so/
