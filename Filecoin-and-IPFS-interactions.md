@@ -12,25 +12,19 @@ libp2p let's us multiplex protocols on the wire so peers can communicate to each
 
 So, when we say IPFS what we mean is libp2p using the bitswap protocol plus a `blockstore` which is IPLD content saved to disk in sectors.
 
-Filecoin also uses libp2p but on a distinctly different network of peers.  It also extends the list of protocols to use graphSwap (as well as bitSwap) plus a filecoin specific protocol.
+Filecoin also uses libp2p and bitswap (on a distinctly different network of peers) - it also extends the list of protocols to use graphSwap (as well as bitSwap) plus a filecoin specific protocol.
 
-OPEN QUESTION: do both IPFS and Filecoin save CAR files to disk
+We can say that Filecoin uses IPFS under the hood because IPFS is the combination of libp2p and bitswap and Filecoin also uses both of these.
 
-OPEN QUESTION: is an IPFS repo (i.e. on disk storage) compatible with Filecoin?
+However - [lotus](https://github.com/filecoin-project/lotus) does **not** use [go-ipfs](https://github.com/ipfs/go-ipfs) under the hood, these are distinctly different projects that run on different networks of peers.
 
----
-
-The following things are separate but related in the following way:
-
-* **The [IPFS _codebase_](https://github.com/ipfs/go-ipfs)**
-* **The Filecoin _codebase_** e.g. [Lotus](https://lotus.filecoin.io/docs/set-up/install/)
-  * [“all Filecoin nodes are IPFS nodes under the hood”](https://docs.filecoin.io/about-filecoin/ipfs-and-filecoin/)) <---- **clarification** they both use libp2p and bitswap under the hood rather than filecoin uses IPFS under the hood.  Filecoin does not depend on an IPFS node running locally rather it shares the same codebase via libp2p
-* **The IPFS _network_** <- a standalone network for storage but with no incentive structure for persistence (you just make data you’ve got locally available on IPFS by publishing it, others can download it, but if you go offline, that data isn’t accessible any more - ["Filecoin and IPFS are two separate, complementary protocols"](https://docs.ipfs.io/concepts/faq/#ipfs-and-filecoin))
+* **The IPFS _network_** <- no incentive structure for persistence; you just make data you’ve got locally available on IPFS by publishing it, others can download it, but if you go offline, that data isn’t accessible any more
   * This network is specified/seeded by a [bootstrap list](https://docs.ipfs.io/how-to/modify-bootstrap-list/)
-* **The Filecoin _network_** <- separate networks ([“Filecoin nodes don’t join or participate in the public IPFS DHT”](https://docs.filecoin.io/about-filecoin/ipfs-and-filecoin/), [“Filecoin is the missing incentive layer for IPFS and verifies that your data is being stored, while maintaining the efficiency, authenticity and resiliency provided by IPFS”](https://filecoin.io/build/#tools-and-more))
-  * The filecoin network is **not** a seperate instance of the IPFS network
+* **The Filecoin _network_** <- separate to the IPFS network ([“Filecoin nodes don’t join or participate in the public IPFS DHT”](https://docs.filecoin.io/about-filecoin/ipfs-and-filecoin/), [“Filecoin is the missing incentive layer for IPFS and verifies that your data is being stored, while maintaining the efficiency, authenticity and resiliency provided by IPFS”](https://filecoin.io/build/#tools-and-more))
 
 ---
+
+### notes and open questions
 
 I do not believe that you can actually “ignore IPFS completely” for what you intend to do
 
@@ -57,7 +51,7 @@ The thinking here is that:
 
 **ANSWER** - No - it is a single network with 3 multiplexed protocols (because libp2p lets you do that (neat)) - bitswap, graphswap and filecoin specific protocol (streaming protocol to update the chain)
 
-**OPEN QUESTION** - when specifying, say, a list of CIDs for a Bacalhau job to run on, would we expect to be able to specify CIDs in the IPFS network, or the Filecoin network? In the latter case, they would be sealed, and need to be unsealed. Assuming we specify the CIDs as IPLD addresses, can IPLD reference files in the Filecoin network?
+**QUESTION** - when specifying, say, a list of CIDs for a Bacalhau job to run on, would we expect to be able to specify CIDs in the IPFS network, or the Filecoin network? In the latter case, they would be sealed, and need to be unsealed. Assuming we specify the CIDs as IPLD addresses, can IPLD reference files in the Filecoin network?
 
 **NOTES** - look at the IPFS codebase and find out how to check if a CID lives locally in the repository - do the same with the filecoin codebase and confirm that the format of the CID is the same.  Put another way - are CID's truely content addressable and transferable between both networks?  
 
@@ -66,13 +60,17 @@ The thinking here is that:
   * no - OK - is there a node on Filecoin that has the contents of the CAR file for this CID? 
   * https://lotus.filecoin.io/docs/developers/retrieve-data/
 
-**OPEN QUESTION** - out of curiosity, how do the Filecoin and IPFS networks avoid interfering with eachother, by, say, a node that connects to both at the same time by accident?
+**QUESTION** - out of curiosity, how do the Filecoin and IPFS networks avoid interfering with eachother, by, say, a node that connects to both at the same time by accident?
 
 **NOTES** - It's not designed to work this way.  IPFS and Filecoin are distinct networks from each other - although they both use libp2p so it is theoretically possible e.g. for a Lotus node to connect to the IPFS network but it would have to speak the right layered protocols in order to interact with it.  
 
-**OPEN QUESTION** - what does Filecoin actually store in its IPFS network? Is it sealed sectors, or something else? Is IPFS used as a way to specify data that is an input to a Filecoin deal?
+**QUESTION** - what does Filecoin actually store in its IPFS network? Is it sealed sectors, or something else? Is IPFS used as a way to specify data that is an input to a Filecoin deal?
 
 **ANSWER** - Filecoin doesn't actually have it's own IPFS network - it just communicates with other nodes over libp2p in the same way.  It stores data in directories that the daemon is responsible for reading and writing to.  In other words Lotus is **stateful** and it's a proxy onto some IPFS thing.
+
+**OPEN QUESTION**: do both IPFS and Filecoin save CAR files to disk
+
+**OPEN QUESTION**: is an IPFS repo (i.e. on disk storage) compatible with Filecoin?
 
 --
 
