@@ -1,0 +1,5 @@
+We took a break from feature work for a couple of weeks to focus on paying down technical debt, adding a docker executor so that Bacalhau can run anywhere -- which unblocked getting CI working -- and getting our first integration test working! It feels like we've slowed down, but the project is in much better shape now, which will speed us up in the next few weeks and avoid regressions as the codebase grows and we add more complexity. These are essential to evolving the project from a prototype into a running network in the future.
+
+We aligned with Juan on the big vision and started work on a design document for what Bacalhau will look like post prototype. The design doc will be ready for wider consumption next week.
+
+We spoke with the FVM team who are interested in building a smart contract implementation of the scheduler. We are introducing a new [Scheduler interface](https://github.com/filecoin-project/bacalhau/blob/cc2c823aabfd5fa2c87624d8aba0a66bba7f4c3e/internal/scheduler/interface.go) which will make it possible for the FVM team to build a smart contract implementation to issue a $BACAL coin!
