@@ -1,4 +1,4 @@
-We took a break from feature work for a couple of weeks to focus on paying down technical debt, adding a docker executor so that Bacalhau can run anywhere - which unblocked getting CI working - getting our first integration test working, built a design document and introduced the first interface in the code!
+We took a break from feature work for a couple of weeks to focus on paying down technical debt, adding a docker executor so that Bacalhau can run anywhere - which unblocked getting CI working - getting our first integration test working, wrote a design document and introduced the first interface in the code!
 
 * It feels like we've slowed down, but the project is in much better shape now, which will speed us up in the next few weeks and avoid regressions as the codebase grows and we add more complexity. Keeping tests green is how we scale the project! This is essential to evolving the project from a prototype into a running network in the future.
 * We aligned with Juan on the big vision and started work on a design document for what Bacalhau will look like post prototype. The design doc will be ready for wider consumption next week.
