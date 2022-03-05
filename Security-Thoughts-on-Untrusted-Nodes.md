@@ -24,6 +24,7 @@ However, there is quite a bit of thinking in the context of MPC (multi-party com
 * Rosetta - Privacy-preserving framework based on TF - https://github.com/LatticeX-Foundation/Rosetta/
 * Swanky - Rust privacy preserving framework https://github.com/GaloisInc/swanky
 * TF Encrypted - a framework for encrypted machine learning in TensorFlow https://github.com/tf-encrypted/tf-encrypted
+* TF Federated Learning - https://ai.googleblog.com/2022/02/federated-learning-with-formal.html
 
 # Papers
 - Refereed Delegation of Computation - https://www.cs.tau.ac.il/~canetti/CRR11.pdf
