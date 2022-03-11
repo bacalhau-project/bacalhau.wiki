@@ -15,9 +15,7 @@ This work introduces:
 
 ## Feature work
 
-Then we got back to feature work, exciting!
-
-In particular, we worked on the **Nondeterministic Tracing + Reputation Verifier prototype** (milestones [13](https://github.com/filecoin-project/bacalhau/issues/24), [14](https://github.com/filecoin-project/bacalhau/issues/14), [15](https://github.com/filecoin-project/bacalhau/issues/25)).
+Then we got back to feature work, exciting! In particular, we worked on the **Nondeterministic Tracing + Reputation Verifier prototype** (milestones [13](https://github.com/filecoin-project/bacalhau/issues/24), [14](https://github.com/filecoin-project/bacalhau/issues/14), [15](https://github.com/filecoin-project/bacalhau/issues/25)).
 
 **CLI changes:**
 * Client can specify concurrency in `job submit --concurrency=N` and have the job only be run that many times.
