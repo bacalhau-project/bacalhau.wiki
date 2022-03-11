@@ -5,7 +5,7 @@ We started this week by [landing a major PR](https://github.com/filecoin-project
 This work introduces:
 
 * Introduced "Requester" node
-* Implemented Schheduler interface with libp2p messaging backend
+* Implemented Scheduler interface with libp2p messaging backend
 * Hooked up compute node and requester node subscriptions to scheduler interface
 * End to end job lifecycle
   * Submit job -> compute node considers job
