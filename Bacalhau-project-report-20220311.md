@@ -29,5 +29,4 @@ We have also done a ton of design and planning work on how to get Bacalhau to pr
 
 Demo!
 
-[![Watch the video](https://user-images.githubusercontent.com/264658/157901296-2443fb79-0413-4903-8c75-0ebb2fddadaf.mp4)]
-
+https://user-images.githubusercontent.com/264658/157901296-2443fb79-0413-4903-8c75-0ebb2fddadaf.mp4
