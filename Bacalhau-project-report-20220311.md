@@ -1,4 +1,4 @@
-We started this week by landing a major PR which finishes porting our existing code to use the new [Scheduler interface](https://github.com/filecoin-project/bacalhau/blob/main/internal/scheduler/interface.go). This proves that the scheduler interface is usable and we've convinced ourselves that it can be replaced with a smart contract in due course.
+We started this week by [landing a major PR](https://github.com/filecoin-project/bacalhau/pull/48) which finishes porting our existing code to use the new [Scheduler interface](https://github.com/filecoin-project/bacalhau/blob/main/internal/scheduler/interface.go). This proves that the scheduler interface is usable and we've convinced ourselves that it can be replaced with a smart contract in due course.
 
 This work introduces:
 
