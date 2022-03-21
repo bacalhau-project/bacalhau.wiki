@@ -10,7 +10,7 @@ We also discovered some exciting flakiness due to the way IPFS aggressively peer
 
 Phew. Tests are _reliably_ green now.
 
-## Planning! Getting Bacalhau to production!
+## Getting Bacalhau to production!
 
 Kai and I spent the rest of the time this week thinking big picture about how to get Bacalhau to production in the most rapid, reasonable and secure way possible.
 
