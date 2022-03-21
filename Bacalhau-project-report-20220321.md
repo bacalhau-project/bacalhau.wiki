@@ -1,6 +1,6 @@
 Mostly a tech debt and planning week this week.
 
-## Tech debt
+## Tech debt – test flakes
 
 [Dave's logging PR](https://github.com/filecoin-project/bacalhau/pull/55) got us into test flakiness hell (not Dave's fault!) with an [obscure Golang deadlock](https://github.com/golang/go/issues/23019) to do with grandchild processes not closing their pipes that was only affecting our Docker runtime in `go test`. The solution was [this obscure fix](https://go-review.googlesource.com/c/go/+/42271/3/misc/android/go_android_exec.go#37). 😱 Golang is a really good language but dealing with subprocesses and concurrency reliably seems to be hard everywhere.
 
