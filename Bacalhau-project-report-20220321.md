@@ -12,6 +12,8 @@ Phew. Tests are _reliably_ green now.
 
 ## Planning! Getting Bacalhau to production!
 
+Kai and I spent the rest of the time this week thinking big picture about how to get Bacalhau to production in the most rapid, reasonable and secure way possible.
+
 We have now published [this plan](https://docs.google.com/document/d/15sQo_Ykx7qVi9l9LJKtv3P7kAq6b-VGcXL6a3xg8ERI/edit#) for how to get a sensibly scoped Bacalhau into production, targeting October. We'll go over this plan and the design that it entails in detail in Paris. Please leave comments on the doc!
 
 The document is now with the Powers That Be (TM) for approval.
