@@ -1,6 +1,8 @@
 Mostly a research and planning week this week. Started working on the WASM runtime as well but nothing to report there yet.
 
-We met with @dignifiedquire who is a Protocol Labs expert on blockchain, payments and WASM. We also interacted with Alex Terrezas who wrote a report on tokenomics for Bacalhau. We further developed the design and propose below a concrete protocol for Bacalhau. **Please find attacks on it and report them in the #bacalhau channel on Slack!**
+We met with @dignifiedquire who is a Protocol Labs expert on blockchain, payments and WASM. We also interacted with Alex Terrezas who wrote a report on tokenomics for Bacalhau.
+
+We further developed the design and propose below a concrete protocol for Bacalhau. **Please find attacks on it and report them in the #bacalhau channel on Slack!**
 
 We also produced research on payment, incentives & rewards, partial verification, and summarize the work on nondeterministic jobs.
 
