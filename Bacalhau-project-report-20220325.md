@@ -31,6 +31,8 @@ We will also do programmatic verification. Rather than [TrueBit's approach](http
 
 ## Verification protocol
 
+To be implemented as a smart contract.
+
 Not "optimistic" exactly (no separate verifier role) but sort-of. The clients randomly choose to verify work by getting it re-done by random participants in the network. The rewards for verification jobs are high enough that everyone should want to do them. Clients and servers both stake money. The punishment for clients of not correctly verifying hashes is that they get slashed. The punishment for servers of not correctly doing work is that they get slashed.
 
 Below read "client" as shorthand for "trusted (by client) requestor node on behalf of client".
