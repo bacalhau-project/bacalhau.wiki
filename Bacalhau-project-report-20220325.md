@@ -79,13 +79,13 @@ Significant effort during the prototyping phase went into investigating support 
 
 Links: 
 
-The concept, capturing the traces:
+* The concept, capturing the traces:
 https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220128
 
-Calculating the traces:
+* Calculating the traces:
 https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220211
 
-Clustering the traces and giving results a tick or cross:
+* Clustering the traces and giving results a tick or cross:
 https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220311
 
 However in the down-scoping of the production project, we’ve decided to only support deterministic workloads initially. Supporting nondeterministic workloads requires significant signal processing & ML work to do properly, and even then the system has tolerances in it which mean that it will be more likely to be exploitable. It’s doable, but will have to be done after the initial release.
