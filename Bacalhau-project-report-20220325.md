@@ -12,7 +12,7 @@ Bacalhau nodes will typically run alongside IPFS and/or Filecoin nodes.
 
 Payment will either be via FIL or a new BACAL coin. Whether we do an ICO or not is TBD.
 
-We have evaluated TrueBit (ref [this report](https://pl-strflt.notion.site/Project-Bacalhau-Ecosystem-and-Economic-Analysis-ac92d3da2b224615b868d96fc0c140b6)) but it does not seem to actually be in use in Golem. The fact that TrueBit requires a computation to be subdivisible into arbitrarily small pieces makes it impractical for use in Bacalhau. What's more, we can't see that Golem actually implements any verification currently, either for its legacy WASM runtime or its newer Docker-like VM runtime. We will continue to research this.
+We have evaluated TrueBit (ref [this report](https://pl-strflt.notion.site/Project-Bacalhau-Ecosystem-and-Economic-Analysis-ac92d3da2b224615b868d96fc0c140b6)) but it does not seem to actually be in use in Golem. The fact that TrueBit requires a computation to be subdivisible into arbitrarily small pieces makes it impractical for use in Bacalhau. What's more, we can't see that Golem actually implements any verification currently, either for its legacy WASM runtime or its newer Docker-like VM runtime. We will continue to research this. If anyone has any more information on this please let me know (@lukemarsden on Filecoin Slack, #bacalhau channel)!
 
 Payment, incentives and rewards will be mediated by a smart contract (prototyped in Solidity and maybe ported to Rust) running on the FVM mainnet when FVM launches.
 
