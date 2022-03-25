@@ -81,10 +81,8 @@ Links:
 
 * The concept, capturing the traces:
 https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220128
-
 * Calculating the traces:
 https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220211
-
 * Clustering the traces and giving results a tick or cross:
 https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220311
 
