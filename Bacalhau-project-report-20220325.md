@@ -4,6 +4,8 @@ We met with @dignifiedquire who is a Protocol Labs expert on blockchain, payment
 
 We also produced research on payment, incentives & rewards, partial verification, and summarize the work on nondeterministic jobs.
 
+The following research is also available on [google docs here](https://docs.google.com/document/d/1MT3gCSDp1nxC5payNW4LAUuoAzTPef3TzM-2mzUI27w/edit#) which is a convenient place to comment on it. It's reproduced here for convenience.
+
 # Payment, incentives & rewards
 
 Bacalhau nodes will typically run alongside IPFS and/or Filecoin nodes.
