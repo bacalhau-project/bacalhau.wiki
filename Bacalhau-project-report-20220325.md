@@ -24,11 +24,9 @@ Bacalhau compute nodes and requester nodes will coordinate by subscribing to the
 
 Hopefully FVM will be efficient enough not to need a layer 2 e.g. zk rollup system on top. However we will need to be careful since paying for compute over time relies on many tiny payments. The gas fees need to not exceed the fees actually paid for compute. Good thing we will not be running on Ethereum mainnet!
 
-Since Bacalhau is not a LURK based system (at least initially; however it hopes to provide a framework for such systems), Bacalhau will target a "spectrum of trust" that builds on top of existing human trust systems. Access to mainnet for compute nodes will not be open to the public, there will be an approval process that involves signing an old-fashioned legal contract that says we (Protocol Labs) will sue you if you steal users' data or provide incorrect results. Similarly requester nodes will need to be verified and will not be able to request jobs until they have paid into (staked funds) in the system. If they are found to be malicious their wallets will be slashed (the FIL will be burned).
+Since Bacalhau is not a LURK based system (at least initially; however it hopes to provide a framework for such systems), Bacalhau will target a "spectrum of trust" that builds on top of existing human trust systems.
 
-This will provide a base level of trust for participants.
-
-We will also do programmatic verification. Rather than [TrueBit's approach](https://people.cs.uchicago.edu/~teutsch/papers/truebit.pdf) which requires a separate verifier role, we will have clients drive the verification of results. This might not make Bacalhau results globally verifiable, but they are verifiable to the people who are paying for them, which is sufficient. Having clients verify results (by requesting some of them are re-done) simplifies the system since they are already incentivised to get correct answers, and so no "forced errors" are required.
+We will do programmatic verification. Rather than [TrueBit's approach](https://people.cs.uchicago.edu/~teutsch/papers/truebit.pdf) which requires a separate verifier role, we will have clients drive the verification of results. This might not make Bacalhau results globally verifiable, but they are verifiable to the people who are paying for them, which is sufficient. Having clients verify results (by requesting some of them are re-done) simplifies the system since they are already incentivised to get correct answers, and so no "forced errors" are required.
 
 
 ## Verification protocol
