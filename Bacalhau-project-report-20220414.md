@@ -61,7 +61,7 @@ Dhash also pointed us to [gg](https://stanford.edu/~sadjad/gg-paper.pdf) - [demo
 
 ## OpenTelemetry
 
-Dave also got OpenTelemetry working in Bacalhau, which is awesome:
+Dave got OpenTelemetry working in Bacalhau, which is awesome:
 
 <img width="1224" alt="CleanShot 2022-04-14 at 09 57 33@2x" src="https://user-images.githubusercontent.com/264658/163382114-32a3bf58-426a-4e27-a0bf-9fdb5d461ff0.png">
 
