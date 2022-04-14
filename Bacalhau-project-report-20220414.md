@@ -20,7 +20,7 @@ Whereas the user might just say `sed` :-)
 
 Similarly, the low level spec might define:
 
-* A specific function, written in a specific version of Python
+* A specific function, written in a specific version of Python, with a specific CID passed as a file-like function argument
 * With a specific set of versioned PyPI packages installed
 * Running in WASM
 * With certain WASM security properties (i.e. randomness disabled, threading disabled)
