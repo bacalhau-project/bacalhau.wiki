@@ -95,4 +95,4 @@ Expect more updates on these topics next week!
 
 # Thank you!
 
-Huge thanks especially to Carolyn Lee and David Aronchick for arranging the summit. It was highly motivating and energising to connect and share ideas with this awesome community in real life. 😄 
+Huge thanks especially to Carolyn Lee and David Aronchick for arranging the summit, and to Protocol Labs for funding it. It was highly motivating and energising to connect and share ideas with this awesome community in real life. 😄 
