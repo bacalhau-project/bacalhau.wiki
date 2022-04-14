@@ -2,7 +2,7 @@
 
 The Compute-over-Data summit in Paris was a roaring success from our perspective: we got all the right minds in the room together and spent 3 days aligning on what we're building, deep-diving into specific design topics and hacking on the implementations. We also got valuable insights from folks who had built things like this before, which will be super valuable in avoiding pitfalls moving forwards.
 
-The [IPCS Master Plan](https://docs.google.com/document/d/1j4SIunk3v2ezUgQYUbOfK7lQaCYPOkVQiEOiXqAUfiI/edit#heading=h.7swkwe805eap) is still solid, and we are proceeding on that basis (e.g. we are working on [Phase 1](https://docs.google.com/document/d/1j4SIunk3v2ezUgQYUbOfK7lQaCYPOkVQiEOiXqAUfiI/edit#heading=h.217ouqz4tr9n) now), however the summit was valuable because we got additional detail/planning on specific sub-topics, which I'll outline here.
+The [IPCS Master Plan](https://docs.google.com/document/d/1j4SIunk3v2ezUgQYUbOfK7lQaCYPOkVQiEOiXqAUfiI/edit#heading=h.7swkwe805eap) is still solid, and we are proceeding on that basis (e.g. we are working on [Phase 1](https://docs.google.com/document/d/1j4SIunk3v2ezUgQYUbOfK7lQaCYPOkVQiEOiXqAUfiI/edit#heading=h.217ouqz4tr9n) now), however the summit was valuable because we got additional detail/planning on specific sub-topics and focus areas, which I'll outline here.
 
 ## Plumbing and porcelain
 
