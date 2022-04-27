@@ -12,7 +12,7 @@ libp2p let's us multiplex protocols on the wire so peers can communicate to each
 
 So, when we say IPFS what we mean is libp2p using the bitswap protocol plus a `blockstore` which is IPLD content saved to disk in sectors.
 
-Filecoin also uses libp2p (on a distinctly different network of peers) - but it uses it's own suite of libp2p protocols (including graphSwap).
+Filecoin also uses libp2p (on a distinctly different network of peers) - but it uses it's own suite of libp2p protocols (including graphsync).
 
 In simple terms - ipfs and filecoin share the libp2p codebase but implement their own protocols; [lotus](https://github.com/filecoin-project/lotus) does **not** use [go-ipfs](https://github.com/ipfs/go-ipfs) under the hood, these are distinctly different projects that run on different networks of peers.
 
@@ -47,7 +47,7 @@ The thinking here is that:
   
 **QUESTION** - is the filecoin network two layered networks (IPFS + blockchain on top) or is it all one libp2p mesh?
 
-**ANSWER** - No - it is a single network with 3 multiplexed protocols (because libp2p lets you do that (neat)) - bitswap, graphswap and filecoin specific protocol (streaming protocol to update the chain)
+**ANSWER** - No - it is a single network with 3 multiplexed protocols (because libp2p lets you do that (neat)) - bitswap, graphsync and filecoin specific protocol (streaming protocol to update the chain)
 
 **QUESTION** - when specifying, say, a list of CIDs for a Bacalhau job to run on, would we expect to be able to specify CIDs in the IPFS network, or the Filecoin network? In the latter case, they would be sealed, and need to be unsealed. Assuming we specify the CIDs as IPLD addresses, can IPLD reference files in the Filecoin network?
 
