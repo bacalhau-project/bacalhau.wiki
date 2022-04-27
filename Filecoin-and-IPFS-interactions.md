@@ -12,11 +12,9 @@ libp2p let's us multiplex protocols on the wire so peers can communicate to each
 
 So, when we say IPFS what we mean is libp2p using the bitswap protocol plus a `blockstore` which is IPLD content saved to disk in sectors.
 
-Filecoin also uses libp2p and bitswap (on a distinctly different network of peers) - it also extends the list of protocols to use graphSwap (as well as bitSwap) plus a filecoin specific protocol.
+Filecoin also uses libp2p (on a distinctly different network of peers) - but it uses it's own suite of libp2p protocols (including graphSwap).
 
-We can say that Filecoin uses IPFS under the hood because IPFS is the combination of libp2p and bitswap and Filecoin also uses both of these.
-
-However - [lotus](https://github.com/filecoin-project/lotus) does **not** use [go-ipfs](https://github.com/ipfs/go-ipfs) under the hood, these are distinctly different projects that run on different networks of peers.
+In simple terms - ipfs and filecoin share the libp2p codebase but implement their own protocols; [lotus](https://github.com/filecoin-project/lotus) does **not** use [go-ipfs](https://github.com/ipfs/go-ipfs) under the hood, these are distinctly different projects that run on different networks of peers.
 
 * **The IPFS _network_** <- no incentive structure for persistence; you just make data you’ve got locally available on IPFS by publishing it, others can download it, but if you go offline, that data isn’t accessible any more
   * This network is specified/seeded by a [bootstrap list](https://docs.ipfs.io/how-to/modify-bootstrap-list/)
