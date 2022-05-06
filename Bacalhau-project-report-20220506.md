@@ -22,7 +22,7 @@ The big news here is that the [PyScript](https://pyscript.net/) project launched
 
 We spent quite a lot of time scrabbling around in the dirt looking for ways to get Pyodide running in WASI (e.g. wasmtime) with library support, but concluded that's a ways off. This has to do with Pyodide dependencies on the Emscriptem APIs, [full details here](https://github.com/pyodide/pyodide/issues/558). Instead, we are going to go with Node.js support. Here is a POC of Node.js running entirely outside the browser (in the CLI), running pandas data engineering code:
 
-```
+```javascript
 async function main() {
     let pyodide_pkg = await import("./pyodide/pyodide.js");
     let pyodide = await pyodide_pkg.loadPyodide({indexURL: "./pyodide/"});
