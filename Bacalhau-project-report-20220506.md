@@ -86,3 +86,4 @@ So now the questions are:
 
 * Can we make it deterministic by turning off all sources of entropy? (by hacking the pyodide npm package?)
 * How do we hook up data from ipfs? can we just pass a file descriptor connected to a CID into wasm? maybe using https://github.com/ipfs/js-ipfs in the outer node code, or our ipfs docker sidecar?
+* Implement a wasm compute driver and a CLI subcommand for submitting a python function and requirements.txt
