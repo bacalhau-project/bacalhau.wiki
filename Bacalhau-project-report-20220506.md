@@ -4,11 +4,11 @@ Work is underway in parallel on the productionizing / "the big refactor" branch,
 
 The goal is to, by the end of May, launch a real network (where we run ~10 nodes ourselves on GCP) with some real sample data pinned to those nodes usable by the public.
 
-* Custom container images support so people can bring their own workloads
+* Custom container images support so people can bring their own workloads (unverifiable, since arbitrary nondeterministic docker)
 * Generally reliable, production-ready code
 
 Nice to have for the launch:
-* Technology preview of Python WASM
+* Technology preview of Python WASM (which in future will be verifiable)
 
 # Big refactor
 
