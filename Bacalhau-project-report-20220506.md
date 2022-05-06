@@ -1,4 +1,4 @@
-Work is now underway in parallel on the productionizing / "the big refactor" branch, and investigating Python data science tools in WASM.
+Work is underway in parallel on the productionizing / "the big refactor" branch, and investigating Python data science tools in WASM.
 
 # End of May launch! :rocket: 
 
