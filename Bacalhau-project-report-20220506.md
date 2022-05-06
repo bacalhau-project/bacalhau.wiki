@@ -16,6 +16,18 @@ The goal here is to add support for custom docker images along with ripping out 
 
 We have made great progress with this and the code in the docker-image branch is in a much better state, with in-memory implementations to enable unit testing and a new IPFS docker sidecar storage driver. We've had some battles with stability with the IPFS docker sidecar with FUSE, and are also working on an alternative, simpler `ipfs get` based implementation. (It turns out the ipfs daemon copies the data locally anyway, so just doing an `ipfs get` before starting the container is way simpler and just as expensive in terms of disk usage/copying. We can optimize away the copying in a later phase.)
 
+Tasks completed:
+
+ * noop executor and inprocess scheduler
+ * test the scheduling logic with the noop and inprocess mocks
+ * fuse mount ipfs docker storage driver
+ * start and manage the fuse mount docker sidecar container
+ * debug and test for the fuse mount ipfs storage driver
+ * general tooling:
+   * devstack with ipfs servers only
+   * function waiters with early error cancellation
+   * test utils for adding files and waiting for jobs
+
 # WASM
 
 The big news here is that the [PyScript](https://pyscript.net/) project launched in the PyCon keynote and was all over Twitter. This is a push to run Python in the browser via WASM. **This is great news for us** because it's based on pyodide, the Python WASM runtime we were already looking at, and this means there will be a lot more attention on Pyodide and folks making their libraries work with it if they don't already. PyOdide already supports [quite a few packages](https://pyodide.org/en/stable/usage/packages-in-pyodide.html) and while PyTorch and Tensorflow are quite a way off, numpy, pandas, scikit-learn and scikit-image are working and those are great staples for Python data engineering and data science work. 
