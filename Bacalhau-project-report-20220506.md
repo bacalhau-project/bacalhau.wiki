@@ -8,7 +8,7 @@ The goal is to, by the end of May, launch a real network (where we run ~10 nodes
 * Generally reliable, production-ready codebase - ready to start scaling contributors as well
 
 Nice to have for the launch:
-* Technology preview of Python WASM (which in future will be verifiable)
+* Technology preview of Python WASM (which in future will be verifiable because we should be able to make it deterministic)
 
 # Big refactor
 
