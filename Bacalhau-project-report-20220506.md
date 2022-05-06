@@ -2,7 +2,7 @@ Work is now underway in parallel on the productionizing / "the big refactor" bra
 
 # End of May launch! :rocket: 
 
-The goal is to, by the end of May, launch a real network (where we run ~10 nodes ourselves on GCP) with real data pinned to those nodes usable by the public.
+The goal is to, by the end of May, launch a real network (where we run ~10 nodes ourselves on GCP) with some real sample data pinned to those nodes usable by the public.
 
 * Custom container images support so people can bring their own workloads
 * Generally reliable, production-ready code
