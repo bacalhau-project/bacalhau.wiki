@@ -12,7 +12,7 @@ Nice to have for the launch:
 
 # Big refactor
 
-The goal here is to add support for custom docker images along with ripping out a lot of prototype code and upgrading it to production-readiness.
+The goal here is to add support for custom docker images along with ripping out a lot of prototype code and upgrading it to production-readiness with nice interfaces.
 
 We have made great progress with this and the code in the docker-image branch is in a much better state, with in-memory implementations to enable unit testing and a new IPFS docker sidecar storage driver. We've had some battles with stability with the IPFS docker sidecar with FUSE, and are also working on an alternative, simpler `ipfs get` based implementation. (It turns out the ipfs daemon copies the data locally anyway, so just doing an `ipfs get` before starting the container is way simpler and just as expensive in terms of disk usage/copying.)
 
