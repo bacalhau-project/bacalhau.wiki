@@ -82,7 +82,7 @@ undefined
 
 Look, pandas dataframes in WASM!
 
-So now the questions are:
+So now the next questions/tasks are:
 
 * Can we make it deterministic by turning off all sources of entropy? (by hacking the pyodide npm package?)
 * How do we hook up data from ipfs? can we just pass a file descriptor connected to a CID into wasm? maybe using https://github.com/ipfs/js-ipfs in the outer node code, or our ipfs docker sidecar?
