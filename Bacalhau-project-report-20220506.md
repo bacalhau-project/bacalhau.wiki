@@ -80,7 +80,7 @@ undefined
 undefined
 ```
 
-Look, pandas dataframes!
+Look, pandas dataframes in WASM!
 
 So now the questions are:
 
