@@ -4,7 +4,7 @@ Great progress this week on the big refactor: we now have the entire test suite 
 
 The new codebase supports arbitrary docker images, but has also had a significant rewrite so that objects have in-memory mocks, which opens the door to unit testing and integrating testing as well as end-to-end testing.
 
-The IPFS-with-Docker storage driver has been battle hardened, after fighting significant flakiness with Docker networking interactions with IPFS, we believe the remaining daemons lurking in that particular machine have been exorcised.
+The IPFS-with-Docker storage driver has been battle hardened, after fighting significant flakiness with Docker networking interactions with IPFS, we believe the remaining daemons lurking in that particular machine have been exorcised by just using the host network.
 
 We also discovered that the IPFS FUSE driver actually copies the file locally before it makes it available over FUSE, which rather obviates the value of using FUSE at all. To that end, we implemented an equivalent but simpler "IPFS API copy" storage driver which just uses the IPFS API to copy a CID to temporary storage before running the job on it. We'll implement a more performant streaming interface later, when we get onto the performance milestones.
 
