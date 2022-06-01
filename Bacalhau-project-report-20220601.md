@@ -37,6 +37,8 @@ luke@chunky:~$ dig +short txt _dnsaddr.bootstrap.production.bacalhau.org
 
 But libp2p complains when you give it a `/dnsaddr/bootstrap.production.bacalhau.org` because it doesn't have a `/p2p` segment, even though when you _resolve_ the dnsaddr it gives you nodes which have the `/p2p` segment in them. If anyone knows how to fix this, please let us know. Failing that, we will go read the go-ipfs code to figure out how that does it.
 
+So we just hardcoded the bootstrap list in the Bacalhau CLI for now. Turns out IPFS does the same thing anyway.
+
 Deploying the bootstrap nodes was kinda funny, because we first had to deploy the nodes, let them generate their own keys, then update the code and release a new version which had all the peers' public keys and IP addresses in them, then upgrade the production cluster. It felt kinda circular, like a snake eating its own tail :-) but it worked!
 
 ## Guy Paterson-Jones
