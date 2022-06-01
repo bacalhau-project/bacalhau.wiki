@@ -21,7 +21,7 @@ The following changes enabled the production network to be deployed:
 
 The Terraform is structured in such a way that you can dial up and down the number of nodes, the size of them in terms of CPU and memory (instance type/machine type) and the size of the attached disks simply by editing the [production.tfvars](https://github.com/filecoin-project/bacalhau/blob/main/ops/terraform/production.tfvars) file and re-running `terraform apply`.
 
-The VMs themselves have stateless boot disks. In particular, any state (such as the keypair, and soon IPFS data directory) will be stored on the external attached disks.
+The VMs themselves have stateless boot disks. In particular, any state (such as the keypair, and soon IPFS data directory) will be stored on the external attached disks. Therefore, we can easily upgrade IPFS, Bacalhau, or change the parameters of the machines without worrying about losing the boot disk state.
 
 ## Bootstrap list, multiaddresses and DNS, oh my!
 
