@@ -11,7 +11,7 @@ Please give it a go.
 
 The following changes enabled the production network to be deployed:
 
-* [Disabling the network](https://github.com/filecoin-project/bacalhau/commit/b262dbb4c1fc800ac1f456c933f5d27ddc358ba8) as a security precaution before going live. Jobs should only require dependencies that are backed into their Docker images and the input files mounted from IPFS in order to produce their output, therefore access to the network shouldn't be needed.
+* [Disabling the network](https://github.com/filecoin-project/bacalhau/commit/b262dbb4c1fc800ac1f456c933f5d27ddc358ba8) as a security precaution before going live. Jobs should only require dependencies that are baked into their Docker images and the input files mounted from IPFS in order to produce their output, therefore access to the network shouldn't be needed.
 
 * Various fixes to make `bacalhau serve` actually work and pick up the network interface to bind to from the right config parameter.
 
