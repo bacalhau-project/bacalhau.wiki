@@ -43,7 +43,7 @@ Deploying the bootstrap nodes was kinda funny, because we first had to deploy th
 
 ## Guy Paterson-Jones
 
-[Guy](https://github.com/Bubblyworld) has just started working with us on the Bacalhau project, and has hit the ground running! He has already ported the JSON-RPC API to a REST API to make it easier to add OpenTelemetry support. We are looking forward to many more great contributions and value add from Guy :-)
+[Guy](https://github.com/Bubblyworld) has just started working with us on the Bacalhau project, and has hit the ground running! He has already ported the JSON-RPC API to a REST API to make it easier to add OpenTelemetry support. We are looking forward to many more great contributions and value add from Guy. Welcome, Guy! :-)
 
 ## Demo
 
