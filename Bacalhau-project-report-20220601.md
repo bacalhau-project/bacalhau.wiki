@@ -25,7 +25,7 @@ The VMs themselves have stateless boot disks. In particular, any state (such as 
 
 ## Bootstrap list, multiaddresses and DNS, oh my!
 
-Initially we tried just pointing the nodes to `/dns4/bootstrap.production.bacalhau.org` but of course this doesn't include the peer IDs (the hash of their public key) so the nodes weren't able to join up to eachother.
+Initially we tried just pointing the nodes to `/dns4/bootstrap.production.bacalhau.org` to peer with eachother but of course this doesn't include the peer IDs (the hash of their public key) so the nodes weren't able to join up to eachother.
 
 Then we tried using dnsaddr like IPFS does:
 ```
