@@ -51,5 +51,5 @@ Based on feedback that the SPs are interested in running Bacalhau, we have moved
 * Finish everything that's in-flight!
 * Basic monitoring of CPU/mem/disk usage on the production nodes
 * Uptime alerting on our production endpoints
-* Python FaaS beta
+* Python FaaS WASM beta
 * More detailed planning around hitting our [various milestones](https://github.com/filecoin-project/bacalhau/milestones) in time for October!
