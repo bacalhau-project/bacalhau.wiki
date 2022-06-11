@@ -9,7 +9,7 @@ Early this week, I spent some time fixing issues on the production network, upgr
 
 ## The team is growing!
 
-With Guy, Kai, Luke, Dave and Vedant all pushing code to Bacalhau, the team is getting bigger! With that in mind, we are starting to adopt more process than was needed when it was just Kai and I hacking on the prototype. To that end...
+With Guy, Kai, Luke, Dave and Vedant all pushing code to Bacalhau, the team is getting bigger! With that in mind, we are starting to adopt more process than was needed when it was just Kai and I hacking together. To that end...
 
 
 ## Kanban board
