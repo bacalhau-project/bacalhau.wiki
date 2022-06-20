@@ -33,9 +33,11 @@ We will have Prometheus exporters in additional to the OpenTelemetry so we can m
 
 # OpenTelemetry
 
-<img width="928" alt="Screenshot 2022-06-19 at 13 53 00" src="https://user-images.githubusercontent.com/264658/174634288-4e5d031c-dbcc-4aa6-97b5-cea0f81dd0d6.png">
-
 OpenTelemetry support is in with the new REST API - and is spanning from CLI to server and back!
+
+Here's a screenshot demonstrating it working for one of our tests:
+
+<img width="928" alt="Screenshot 2022-06-19 at 13 53 00" src="https://user-images.githubusercontent.com/264658/174634288-4e5d031c-dbcc-4aa6-97b5-cea0f81dd0d6.png">
 
 This will be super valuable when (a) turned on in production (soon, as soon as we have a honeycomb key enabled on our production nodes) and (b) in conjunction with the stress test, which will reveal slow areas to focus on optimizing.
 
@@ -44,5 +46,3 @@ This will be super valuable when (a) turned on in production (soon, as soon as w
 
 * Finish the first round of stress testing and (we expect) knock down some low hanging performance/reliability issues
 * Continue work on WASM implementation (Python FaaS)
-
-
