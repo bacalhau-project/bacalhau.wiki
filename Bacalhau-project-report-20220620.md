@@ -9,7 +9,7 @@ We've started using the job selection for our own production nodes, which now ac
 
 # Documentation
 
-A comprehensive [Bacalhau Architecture](https://docs.google.com/document/d/1RFY3WdQPNqzoZF3Co9NN3McRhfOKIUgyn5Qc8GzzlkI/edit) with diagrams was completed in time for the website refresh.
+A comprehensive [Bacalhau Architecture](https://docs.google.com/document/d/1RFY3WdQPNqzoZF3Co9NN3McRhfOKIUgyn5Qc8GzzlkI/edit) document with diagrams was completed in time for the website refresh.
 
 
 # CLI improvements
