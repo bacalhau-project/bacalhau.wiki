@@ -4,7 +4,7 @@ We have added documentation for ["running a node"](https://docs.bacalhau.org/run
 
 We've also added job selection http & exec hooks, which allow service providers to filter jobs that they accept.
 
-We've started using the job selection for our own production nodes, which now accept jobs from any CID on IPFS, rather than just the ones that are local to the nodes 🎉
+We've started using the job selection for our own production nodes, which now accept jobs from any CID on IPFS, rather than just the ones that are local to the nodes. This makes the production network much more useful! 🎉
 
 
 # Documentation
