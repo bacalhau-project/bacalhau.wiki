@@ -19,9 +19,7 @@ The flags `--id-filter`, `--sort-by` and `--reverse` were added to the `bacalhau
 
 # CLI design to support wasm and templates
 
-A [proposal is up for growing the Bacalhau CLI to support multiple frontends and backends](https://docs.google.com/document/d/1PElwrngdbmlktqFI8Ukl5Qnk4kS2YF5jcy3RkGbZkL4/edit#heading=h.82zb3cssmt1m)
-
-This will unlock the WASM implementation.
+A [proposal is up for growing the Bacalhau CLI to support multiple frontends and backends](https://docs.google.com/document/d/1PElwrngdbmlktqFI8Ukl5Qnk4kS2YF5jcy3RkGbZkL4/edit#heading=h.82zb3cssmt1m). This will unlock the WASM implementation.
 
 
 # Stress testing
