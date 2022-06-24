@@ -22,7 +22,7 @@ This requires a new concept of "context" (like a docker build context) which is 
 
 This is nice because the programs themselves will be content-addressed.
 
-Initially WASM workloads will be run in a Node.js context inside a Docker image.
+Initially WASM workloads will be run in a Node.js context inside a Docker container.
 
 ## Stress testing
 
