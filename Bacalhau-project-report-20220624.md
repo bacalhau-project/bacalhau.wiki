@@ -8,9 +8,9 @@ We've continued to develop the CLI UX design and achieved consensus (I think!) o
 
 The first change to "make room" for new user experiences in the CLI has been made: `bacalhau run` is now `bacalhau docker run`.
 
-This will make way for other experiences, like natively specifying python in `bacalhau run python -c "print(1+1)"` or `bacalhau run python -r requirements.txt main.py`
-
 This will be out in the next release (not released yet).
+
+This will make way for other experiences, like natively specifying python in `bacalhau run python -c "print(1+1)"` or `bacalhau run python -r requirements.txt main.py`
 
 ## WASM
 
