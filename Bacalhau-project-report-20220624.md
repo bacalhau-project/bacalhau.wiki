@@ -18,7 +18,7 @@ We've got the test infrastructure in place for the WASM changes, and started wor
 
 The first command to use WASM under the hood will be `bacalhau run python --deterministic` which will force deterministic execution of a Python script in a locked down environment.
 
-This requires a new concept of "context" (like a docker build context) which is a tar file of the local python files and requirements.txt. We don't want to broadcast these contexts on libp2p, since they might be large, so we are going to POST them to the requestor node's REST API, and have the requestor node pin them to IPFS for the duration of the job execution.
+This requires a new concept of "context" (like a docker build context) which is a tar file of the local python files and requirements.txt. We don't want to broadcast these contexts on libp2p, since they might be large, so we are going to POST them to the requestor node's REST API, and have the requestor node pin them to IPFS for the duration of the job execution. Then the wasm executor can mount them into the executor's context at runtime.
 
 This is nice because the programs themselves will be content-addressed.
 
