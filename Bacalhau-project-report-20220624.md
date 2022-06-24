@@ -20,6 +20,8 @@ The first command to use WASM under the hood will be `bacalhau run python --dete
 
 This requires a new concept of "context" (like a docker build context) which is a tar file of the local python files and requirements.txt. We don't want to broadcast these contexts on libp2p, since they might be large, so we are going to POST them to the requestor node's REST API, and have the requestor node pin them to IPFS for the duration of the job execution. Then the wasm executor can mount them into the executor's context at runtime.
 
+For the Pyodide Python runtime in WASM, we'll also need to run a local webserver inside the pyodide container so that the user can choose from a pre-selected set of dependencies they can install.
+
 This is nice because the programs themselves will be content-addressed.
 
 Initially WASM workloads will be run in a Node.js context inside a Docker container.
