@@ -34,7 +34,7 @@ We've switched to [strongly typed enums](https://github.com/filecoin-project/bac
 
 ## UX feedback!
 
-We've iterated on some UX feedback we had from a user in the channel trying to use the tool: they didn't have ipfs running locally, and struggled to have the ipfs daemon running in the background on the node where they were submitting jobs to the Bacalhau network. Now, with [`bacalhau get`](https://github.com/filecoin-project/bacalhau/issues/255), the Bacalhau CLI will temporarily connect to the IPFS network to download result files, which dramatically simplifies the UX for users! Guy did a great job with this one.
+We've iterated on some UX feedback we had from a user in the channel trying to use the tool: they didn't have ipfs running locally, and struggled to have the ipfs daemon running in the background on the machine where they were submitting jobs to the Bacalhau network with the CLI. Now, with [`bacalhau get`](https://github.com/filecoin-project/bacalhau/issues/255), the Bacalhau CLI itself will temporarily connect to the IPFS network to download result files, which dramatically simplifies the UX for users! Guy did a great job with this one.
 
 ## Terraform improvements
 
