@@ -26,7 +26,7 @@ Initially WASM workloads will be run in a Node.js context inside a Docker contai
 
 ## Stress testing
 
-Work has continued on the stress testing framework. This is essential to understand where we are against our scale/reliability goals. Hoping to get results soon!
+Work has continued on the stress testing framework. This is essential to understand where we are against our scale/reliability goals. Looking forward to getting results soon, probably next week!
 
 ## Code cleanup and strong types
 
