@@ -1,4 +1,4 @@
-# Progress on WASM & usability
+# Progress on WASM, usability & production-readiness
 
 Several areas of progress this week
 
