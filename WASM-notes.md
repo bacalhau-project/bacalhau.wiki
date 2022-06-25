@@ -17,7 +17,7 @@ REST API -> jobspec
 Language engine is a simple wrapper around
   - if language == python && deterministic
     - wrap PythonWasm executor
-      - PythonWasm executor wraps DockerExecutor{
+      - PythonWasm executor wraps DockerExecutor
         - Image: quay.io/bacalhau/pyodide:1.0.0
         - mount storagespec...
           (context is untarred from REST and pinned as directory in ipfs by requestor node)
