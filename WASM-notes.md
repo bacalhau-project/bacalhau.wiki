@@ -14,7 +14,7 @@ REST API -> jobspec
     ProgramPath: "main.py"
     RequirementsPath: "requirements.txt"
 
-Language engine is a simple wrapper around
+On executor, language engine is a wrapper around
   - if language == python && deterministic
     - wrap PythonWasm executor
       - PythonWasm executor wraps DockerExecutor
