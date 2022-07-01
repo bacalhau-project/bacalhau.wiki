@@ -28,7 +28,7 @@ We have done significant work on the Terraform setup to enable us to launch larg
 
 But between the scale testing progress (above) and the Terraform support now, we are close to being able to run real world scale tests of the above scale.
 
-We have also pre-emptively developed reliability mechanisms as described in the project plan:
+We have also developed reliability mechanisms as described in the project plan:
 
 * max job cpu & memory usage
 * total system cpu & memory usage
