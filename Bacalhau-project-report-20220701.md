@@ -26,7 +26,7 @@ We have done significant work on the Terraform setup to enable us to launch larg
 
 *Goal for phase: Extend the system to work when 100 nodes and have access to 100TB of data in IPFS that jobs are operating on. Still, the error rate might be high.*
 
-But between the scale testing progress (above) and the Terraform support now, we are close to being able to run real world scale tests of the above scale.
+But between the scale testing progress (above) and the Terraform support now, we are close to being able to run real world stress tests of the above scale.
 
 We have also developed reliability mechanisms as described in the project plan:
 
@@ -36,7 +36,7 @@ We have also developed reliability mechanisms as described in the project plan:
 * use limits as part of job selection
 * control loop to bid on jobs previously seen where there was not enough capacity to run
 
-This means that nodes will no longer take on more work than they can do, resulting in nodes crashing.
+This means that nodes will no longer take on more work than they can do, which had been resulting in nodes crashing.
 
 Overall, huge progress on scale & reliability.
 
