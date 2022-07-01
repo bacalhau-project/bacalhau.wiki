@@ -75,5 +75,9 @@ We've made great progress in several other areas this week too:
 
 * Video demo for Dave's keynote on Monday
 * Stress tests against terraform clusters on GCP
+* Make wasm actually deterministic
+* Raw wasm mode (non-python flavor)
+* Support requirements.txt in python wasm+docker flavors
+* `--determinism=false` for `bacalhau run python` with plain docker
 * (multi-file) Extend that system to work when jobs consist of many (thousands) of files, rather than a single file, and we want to distribute the work across the network and run it in parallel.
 * (scale-2) Extend the system to work when 1000 nodes are participating, over 1PB of data. Resolving jobs now may take a very long time (10s of minutes).
