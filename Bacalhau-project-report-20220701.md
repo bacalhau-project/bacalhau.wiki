@@ -55,6 +55,8 @@ To run an inline command against the (soon-to-be) deterministic Python WASM back
 bacalhau run python --deterministic main.py
 ```
 
+<img width="703" alt="Screenshot 2022-07-01 at 17 34 34" src="https://user-images.githubusercontent.com/264658/176939711-18034d6b-925c-4d3b-a80e-34afab0f5636.png">
+
 The latter is brilliantly simple for users to use, since they can just point Bacalhau at an existing python file they have, and under the hood it is quite clever. It sends the current working directory context to the requestor node over the REST API, the requestor node pins it to IPFS, the executor then downloads the context from IPFS and exposes it to the Python WASM executor, which wraps the docker executor with our new pyodide docker image (as an implementation of the python wasm) which then executes the Python code in the pyodide/wasm context inside the container, using the existing Docker functionality to attach the code to the container using IPFS volume mounts. Nice composition of executors!!
 
 # Other pieces
