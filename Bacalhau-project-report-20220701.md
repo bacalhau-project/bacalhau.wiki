@@ -1,3 +1,9 @@
+# Latest demo!
+
+Demo shows Python/WASM backend, see below...
+
+https://user-images.githubusercontent.com/264658/177141865-67ceb4eb-670a-43a3-acfa-b93d444709d2.mp4
+
 # Stress testing, reliability & performance!
 
 This week we finished the stress testing framework we started last week, were able to run it and address a load of reliability & performance issues. We are really happy with the results, take a look for yourself:
