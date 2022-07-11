@@ -27,6 +27,7 @@ The July goals for scale testing are 1000 nodes with access to 1PB data. Getting
 * Log handling - return logs back to the client even in error cases to help with debugging failed user containers
 * WASM volume mounts - present volumes into the Python WASM runtime
 * Addressed more data races/concurrency issues discovered by the Go race detector
+* Implemented `bacalhau version` for reporting client & server versions
 
 ## What's next?
 
