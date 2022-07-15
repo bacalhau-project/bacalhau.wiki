@@ -21,7 +21,7 @@ This will be of great value to us in investigating performance and behavior on t
 
 ## Input/output volumes in Python/WASM
 
-You can now use `-v` and `-o` to mount input and output volumes to Python code running in the WASM runtime (with `bacalhau run python --deterministic`). These volumes are now plumbed all the way through to the CPython instance's virtual filesystem running inside the Node.js WebAssembly runtime. This opens the door to _deterministic_ and therefore _verifiable_ data processing on content-addressible data in IPFS, which is very exciting as it starts to build out a global graph structure of verified `y=f(x)` where `x`, `f` and `y` are content-addressed, and `f` is deterministic and `y` is verified.
+You can now use `-v` and `-o` to mount input and output volumes to Python code running in the WASM runtime (with `bacalhau run python --deterministic`). These volumes are now plumbed all the way through to the CPython instance's virtual filesystem running inside the Node.js WebAssembly runtime. This opens the door to _deterministic_ and therefore _verifiable_ data processing on content-addressible data in IPFS, which is very exciting as it starts to build out a global graph structure of verified `y=f(x)` where `x`, `f` and `y` are content-addressed, and `f` is deterministic and `y` is verified. For all human knowledge!
 
 ## Datastore interface
 
