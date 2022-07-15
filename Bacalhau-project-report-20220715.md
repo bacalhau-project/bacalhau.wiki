@@ -29,6 +29,10 @@ Kai is heads down on a big change under the banner of the "datastore interface" 
 
 The datastore interface is a prerequisite to implementing the parallelism/sharding design.
 
+## Fixed some bugs!
+
+One fun bug was that running the same job twice on the same node didn't work because the CID was already downloaded - so we fixed that, taking care to ensure atomicity for concurrent use - and fixed `bacalhau get` repeatedly downloading the same CID at the same time!
+
 # Changing of the guard
 
 This week we were sad to say goodbye to the most excellent Guy Paterson-Jones, who is off to try his hand at being a rock-climbing instructor. Guy's contributions have been epic and he's awesome, and will be missed.
