@@ -27,6 +27,8 @@ You can now use `-v` and `-o` to mount input and output volumes to Python code r
 
 Kai is heads down on a big change under the banner of the "datastore interface" - this unifies state on the system under a local interface, removing race conditions about local knowledge that were starting to be problematic - and which would slow us down in the future. This will also unlock persistence across Bacalhau nodes restarting, so for example we'll eventually stop forgetting about old jobs every time we upgrade the production network. This is a good foundational improvement to the codebase.
 
+The datastore interface is a prerequisite to implementing the parallelism/sharding design.
+
 # Changing of the guard
 
 This week we were sad to say goodbye to the most excellent Guy Paterson-Jones, who is off to try his hand at being a rock-climbing instructor. Guy's contributions have been epic and he's awesome, and will be missed.
@@ -34,3 +36,9 @@ This week we were sad to say goodbye to the most excellent Guy Paterson-Jones, w
 We are also thrilled to welcome Phil Winder and Enrico Rotundo to the team. Kai and I have worked with Phil and Enrico on several other projects and we know they'll be able to start making productive contributions to the project in no time! The first issues they'll pick up are GPU support and loading external files via HTTP (including e.g. large lists of URLs) as inputs into Bacalhau jobs.
 
 So: quite a bit of my time was spent doing handover with Guy and onboarding Phil and Enrico. Onwards and upwards!
+
+# What's next?
+
+* Land datastore interface
+* More scaling work
+* Implement parallelism/sharding
