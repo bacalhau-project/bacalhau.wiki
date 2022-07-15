@@ -42,3 +42,5 @@ So: quite a bit of my time was spent doing handover with Guy and onboarding Phil
 * Land datastore interface
 * More scaling work
 * Implement parallelism/sharding
+* GPUs
+* HTTP input files
