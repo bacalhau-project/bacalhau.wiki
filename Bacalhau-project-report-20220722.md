@@ -110,4 +110,4 @@ This would form the Master Plan - Part 2, following on from [Part 1](https://doc
 * Support for long-running servers (e.g. web applications, microservices) as well as data processing use-cases
 
 
-If you have comments about what you think we should build, please let us know on the Filecoin Slack, #bacalhau channel :-)
+If you have comments about what you think we should build, please let us know on the Filecoin Slack, #bacalhau channel 😄 
