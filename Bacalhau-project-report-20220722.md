@@ -1,4 +1,4 @@
-# Ramping up quickly
+# Ramping up quickly 🚀 
 
 The new team members Phil and Enrico are ramping up quickly and have already delivered a major feature:
 
