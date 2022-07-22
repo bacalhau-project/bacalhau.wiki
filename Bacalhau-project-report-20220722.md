@@ -77,7 +77,7 @@ This would form the Master Plan - Part 2, following on from [Part 1](https://doc
 * Work to ensure smart contract implementation can approach efficiency of libp2p based solution
 * Throughput is probably more important than latency for batch jobs
 
-*Formal verification
+### Formal verification
 * Formally verifying the Bacalhau smart contract protocol will help ensure correctness and eliminate protocol bugs
 * See: [Glow](https://glow-lang.org/docs/Glow_Explanation.html), [Dafny](https://github.com/ConsenSys/eth2.0-dafny), [Coq](https://nomadic-labs.gitlab.io/coq-tezos-of-ocaml/), [Why3](https://ui.adsabs.harvard.edu/abs/2019arXiv190411281N/abstract)
 
