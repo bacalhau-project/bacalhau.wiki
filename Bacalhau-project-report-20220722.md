@@ -111,3 +111,7 @@ This would form the Master Plan - Part 2, following on from [Part 1](https://doc
 
 
 If you have comments about what you think we should build, please let us know on the Filecoin Slack, #bacalhau channel 😄 
+
+# What's next
+
+* Big push to get scale testing & sharding/parallelism done by the end of the month!
