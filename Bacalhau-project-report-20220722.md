@@ -47,7 +47,7 @@ Dave is working on a benchmark setup so that every commit to every PR gets a cor
 We have started spinning up the nodes that are going to be used for much larger scale stress testing. We are aiming to simulate 1K nodes by having 10 chunky nodes each with 100 bacalhau and IPFS instances on them, all cross-connected, in different cloud regions, which will be the first real test of how the network performs with a large number of nodes and geographically distributed.
 
 
-# Plan for post October
+# Plan for post October 📆 
 
 We've started thinking and planning about what comes next after the "Master Plan - Part 1" goals are achieved, hopefully in October. Here's a preview of our thinking!
 
