@@ -94,10 +94,8 @@ This would form the Master Plan - Part 2, following on from [Part 1](https://doc
 * Build a reputation system around the judgements being made by the verification protocol
 * This would allow a public dashboard of providers and how trustworthy they are
 
-### Financial model
-* Based on the consensus protocol, ensure the financial model is effective from a game-theoretic perspective, building on the formal verification work
-
-[elided]
+### Incentive model
+* Based on the consensus protocol, ensure the incentive model is effective from a game-theoretic perspective, building on the formal verification work
 
 ### Developer experience
 * Continuously improving the UX of the system for users and service providers
