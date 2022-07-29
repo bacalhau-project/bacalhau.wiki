@@ -56,6 +56,9 @@ This really helps mitigate the limitation that you can't use the network inside 
 
 Kai is hard at work on a branch which knocks down globbing, sharding and data parallelism in one fell swoop. This will be ready early next week. The demo of this will be to submit one CID with lots of files in it and automatically split the work across 10 nodes :-)
 
+# `bacalhau run --wait`
+
+Vedant landed a great UX improvement, you can now run `bacalhau run --wait` to wait for the job to finish and then automatically print the output of the job. No more copy pasting the job id into `bacalhau get` 🔥❤️
 
 # What's next
 
