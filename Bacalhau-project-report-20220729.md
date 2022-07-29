@@ -31,6 +31,8 @@ ps, err := pubsub.NewGossipSub(ctx, h, pubsub.WithPeerExchange(true))
 Another example, here is a 2nd devstack peering with one that's already running:
 <img width="534" alt="Screenshot 2022-07-28 at 20 26 41 (1)" src="https://user-images.githubusercontent.com/264658/181806121-a393c64f-d0fb-4910-b6cd-f5147f103a37.png">
 
+And a few seconds later:
+
 <img width="574" alt="Screenshot 2022-07-28 at 20 26 44" src="https://user-images.githubusercontent.com/264658/181806144-c73b88fe-8941-48b8-b6ec-0c7a6886d7e6.png">
 
 It's really nice to watch these systems evolve in front of your eyes.
