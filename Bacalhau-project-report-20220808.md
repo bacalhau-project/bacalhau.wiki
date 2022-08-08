@@ -1,4 +1,4 @@
-# Sharding, globbing & parallelism! 
+# Sharding, globbing & parallelism! ⛓️
 
 We now support parallelizing a job across many nodes.
 
@@ -12,7 +12,7 @@ https://github.com/filecoin-project/bacalhau/blob/main/ROADMAP.md#july
 
 More detail on how this works here: https://github.com/filecoin-project/bacalhau/pull/442
 
-# Performance improvements in large networks
+# Performance improvements in large networks ⚡
 
 This is a work in progress still, but we are working on improving performance in large networks. So far, we've 3x'd performance on 250 node clusters. Lots to do here still.
 
@@ -26,6 +26,10 @@ We're still seeing a fairly high error rate (timeouts) in large networks so addr
 We have started the process of designing how we will integrate Bacalhau with Filecoin. The main initial idea is to support writing to Filecoin via the lotus CLI for outputs of jobs. This way, Bacalhau can be used as a bridge between IPFS (or HTTP!) datasets, processing those datasets and publishing the results to Filecoin as well.
 
 We'll also look at how we can make it easy to integrate with gateways like Web3.storage and Estuary in the future.
+
+# Various bug fixes
+
+There were various bug fixes and improvements to `bacalhau list` and `bacalhau describe`, e.g. supporting short ids.
 
 # Next
 
