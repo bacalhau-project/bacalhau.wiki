@@ -1,4 +1,4 @@
-# Sharding, globbing & parallelism!
+# Sharding, globbing & parallelism! 
 
 We now support parallelizing a job across many nodes.
 
@@ -10,6 +10,7 @@ https://drive.google.com/file/d/1eSaECJ4IT5mEk_sWwmMuxdKJhzb5KVq1/view?usp=shari
 This was a major goal for July, so we are glad to have shipped it :-)
 https://github.com/filecoin-project/bacalhau/blob/main/ROADMAP.md#july
 
+More detail on how this works here: https://github.com/filecoin-project/bacalhau/pull/442
 
 # Performance improvements in large networks
 
