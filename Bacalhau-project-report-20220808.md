@@ -29,7 +29,7 @@ We'll also look at how we can make it easy to integrate with gateways like Web3.
 
 # Various bug fixes
 
-There were various bug fixes and improvements to `bacalhau list` and `bacalhau describe`, e.g. supporting short ids.
+There were various bug fixes and improvements to `bacalhau list` and `bacalhau describe`, e.g. supporting short ids. Also, supporting `-w` working directory argument in `bacalhau docker run`.
 
 # Next
 
