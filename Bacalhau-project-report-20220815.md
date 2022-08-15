@@ -2,6 +2,8 @@
 
 We've been doing a lot of design work and have quite a few WIP branches this week. That's fine, it's the middle of the month :-)
 
+We are also working more on the "master plan part 2" and recruiting - more soon on those items!
+
 
 # Filecoin integration design & WIP
 
