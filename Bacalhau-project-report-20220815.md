@@ -31,6 +31,7 @@ We are collaborating with the Estuary folks and have several SP convos lined up.
   * Avoid reassembling!
   * Therefore, the compute nodes HAVE to do the publishing (they already have the data)
 * Example: S3 Publish drivers → 100 nodes publish individual objects to a bucket
+* For now, compute nodes will have to hold the credentials (e.g. keys) for any publish endpoint - we have no way to securely transmit secrets from clients to compute nodes, given that we can't trust the compute nodes
 
 
 ## Implementation so far
