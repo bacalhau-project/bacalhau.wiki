@@ -1,3 +1,8 @@
+# Design and WIP heavy week
+
+We've been doing a lot of design work and have quite a few WIP branches this week. That's fine, it's the middle of the month :-)
+
+
 # Filecoin integration design & WIP
 
 Our new publisher interface is how we will interface with Filecoin.
@@ -39,14 +44,15 @@ We are collaborating with the Estuary folks and have several SP convos lined up.
 * Improve verifier interface to include verification steps
 * Add "publisher" interface that knows how to upload results of jobs once verified
 
-## Implementation next
 
-* Implement "lotus" and "estuary" publisher interfaces
 
 # Performance WIP
 
 We are developing a "consistent hashing" style approach to picking a subset of nodes to bid on a given job. This should reduce network traffic still further, allowing us to scale performance much more easily. Only once we have non-O(N^2) network traffic we should start thinking about optimizing the transport.
 
-## Performance next
 
+
+# What's next
+
+* Implement "lotus" and "estuary" publisher interfaces
 * Implement and test consistent hashing approach
