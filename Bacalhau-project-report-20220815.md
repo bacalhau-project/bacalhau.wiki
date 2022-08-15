@@ -1,4 +1,4 @@
-# Design and WIP heavy week
+# Design and WIP heavy week ✍️
 
 We've been doing a lot of design work and have quite a few WIP branches this week. That's fine, it's the middle of the month :-)
 
