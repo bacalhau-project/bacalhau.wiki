@@ -53,6 +53,14 @@ We are collaborating with the Estuary folks and have several SP convos lined up.
 We are developing a "consistent hashing" style approach to picking a subset of nodes to bid on a given job. This should reduce network traffic still further, allowing us to scale performance much more easily. Only once we have non-O(N^2) network traffic we should start thinking about optimizing the transport.
 
 
+# Dashboard WIP
+
+Enrico is working on the dashboard to show network stats over time:
+
+![image](https://user-images.githubusercontent.com/264658/184614415-645daa89-0ece-4306-8753-79153b7d443f.png)
+
+This is still a WIP, more soon! This is the [tracking issue](https://github.com/filecoin-project/bacalhau/issues/396).
+
 
 # What's next
 
