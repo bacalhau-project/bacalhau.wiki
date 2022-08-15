@@ -9,12 +9,12 @@ We are collaborating with the Estuary folks and have several SP convos lined up.
 
 ## Phases
 
-* Add support for >1 publish driver
-  * Consider how this relates to the verifier (split verifier into output driver and actual verifier)
-* Write output driver for Lotus
-  * Shell out to CLI
-* Write output driver for Web3.storage/Estuary
-  * Simple API driver
+1. Add support for >1 publish driver
+   * Consider how this relates to the verifier (split verifier into output driver and actual verifier)
+1. Write output driver for Lotus
+   * Shell out to CLI
+1. Write output driver for Web3.storage/Estuary
+   * Simple API driver
 
 ## Design
 
@@ -42,3 +42,11 @@ We are collaborating with the Estuary folks and have several SP convos lined up.
 ## Implementation next
 
 * Implement "lotus" and "estuary" publisher interfaces
+
+# Performance WIP
+
+We are developing a "consistent hashing" style approach to picking a subset of nodes to bid on a given job. This should reduce network traffic still further, allowing us to scale performance much more easily. Only once we have non-O(N^2) network traffic we should start thinking about optimizing the transport.
+
+## Performance next
+
+* Implement and test consistent hashing approach
