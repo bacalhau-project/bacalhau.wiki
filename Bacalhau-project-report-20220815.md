@@ -1,4 +1,4 @@
-# Work towards publisher interface
+# Filecoin integration design & WIP
 
 Our new publisher interface is how we will interface with Filecoin.
 
