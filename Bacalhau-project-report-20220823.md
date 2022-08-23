@@ -39,6 +39,8 @@ This allowed us to narrow down and fix all sorts of subtle mutex bugs, like this
 
 (spot the bug!)
 
+All of which gets us down to few-second latencies in 1000 node clusters, and in the best case, just 200ms latency over the native docker run latency :-)
+
 # Filecoin support!
 
 Kai has finished splitting the publisher interface out from the verifier interface:
