@@ -68,6 +68,11 @@ We also presented Bacalhau in the CoD working group meeting. Skip to 28 minutes 
 
 There's also a nice demo of running video processing locally and then in parallel on the production Bacalhau network, seeing performance improvements through parallelism at [the same video](https://youtu.be/CF38s3fkSXc?list=PL_0VrY55uV192_i40ZgW2IBaMnfNFliYz&t=2037) at 34 minutes.
 
+# Team growth
+
+We have secured another two developers to start work in September, and another two to start in January!
+
+
 # What's next?
 
 * Finish filecoin (lotus + estuary) publishing support
