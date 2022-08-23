@@ -1,4 +1,4 @@
-# ⚡️⚡️⚡️ 1000 node cluster with huge performance wins ⚡️⚡️⚡️
+# ⚡️⚡️⚡️ 1000 node cluster with performance wins ⚡️⚡️⚡️
 
 https://user-images.githubusercontent.com/264658/186164687-ae52c2e4-7dd3-4918-b082-d6a8a1adb061.mp4
 
