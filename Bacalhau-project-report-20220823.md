@@ -8,11 +8,11 @@ This is versus the previous limit (last month) of 750 nodes with very high laten
 
 ## Hashing algorithm to reduce quadratic to linear job scheduling wrt cluster size
 
-There were a series of changes needed to achieve these new scale limits. The most interesting and important one is a change to deciding who bids on a job. It's described in this well-commented function:
+There were a series of changes needed to achieve these new scale limits. The most interesting and important one is a change to deciding who bids on a job. We randomly distribute node ids in a hash space, and map job ids onto the same hash space, and then calculate the distances - dividing the space up into a number of chunks proportional to the number of nodes in the cluster and the number of nodes that we want to bid on a job. This way, the expected number of nodes that will fall within the first chunk is exactly the constant number of nodes that we want to bid on the job! It's described in more detail in this well-commented function:
 
 ![image (6)](https://user-images.githubusercontent.com/264658/186170450-cf995bde-dab5-40de-8267-acae8b73fbf4.png)
 
-The key observation here is that we are making the number of messages sent on the libp2p network no longer `O(size of network)` and instead `O(1)`. So while the amount of CPU needed overall to run a larger libp2p network is higher, the CPU used to schedule jobs is no longer quadratically higher `O(number of nodes * number of messages)`, but rather just linear in the number of nodes `O(number of nodes * constant)`
+We then never bid on jobs if the delay is above a certain threshold. The key observation here is that we are making the number of messages sent on the libp2p network no longer `O(size of network)` and instead `O(1)`. So while the amount of CPU needed overall to run a larger libp2p network is higher, the CPU used to schedule jobs is no longer quadratically higher `O(number of nodes * number of messages)`, but rather just linear in the number of nodes `O(number of nodes * constant)`
 
 ## Understanding memory usage and CPU
 
