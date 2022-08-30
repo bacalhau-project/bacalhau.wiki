@@ -43,6 +43,10 @@ With the deterministic verifier, once a job has completed - we calculate a hash 
 
 So, now users can run a job across several nodes and get a level of confidence that they are getting valid results! NOTE: this assumes the user's jobs are actually deterministic, which the WASM executor can help with, but we are not enforcing that all jobs must use the WASM executor in order to attempt deterministic verification.
 
+## Spreading Algorithm
+
+As part of the [future work to prevent Sybil attacks](https://github.com/filecoin-project/bacalhau/issues/68), we will need a way for verification jobs to be checked against a sample of the network which is sampled randomly, i.e. "evenly spread". In order to do this, we are adding a new field to the JobSpec which can be controlled by a `--min-bids` parameter. This parameter in a JobSpec requires the requestor node to wait until this many bids have come in, before issuing bid acceptances to concurrency-many jobs. This is an important step towards being able to dissuade malicious actors on the network.
+
 ## Security work
 
 We have determined two threat models so far: a malicious client spamming the public API of the nodes, which we'll solve with rate limiting at the REST level, and a malicious requestor node (or compute node) spamming the libp2p transport, which we'll solve with rate limiting at the libp2p level.
