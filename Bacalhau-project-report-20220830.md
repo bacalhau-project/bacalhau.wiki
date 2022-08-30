@@ -1,6 +1,6 @@
 # Nearly at the end of _Master Plan - Part 1!_
 
-## Filecoin support - read side
+## Filecoin Support - Read Side
 
 The feedback we've had from Storage Providers is that they often have unsealed copies of the data locally for fast retrieval. If those SPs are also participating in the Bacalhau network, it would be great (and a competitive advantage for them!) if they could enable compute over those unsealed copies of the data they have local access to. Today we're enabling this with Bacalhau, with new capabilities!
 
@@ -12,7 +12,7 @@ There is a new [CLI option](https://github.com/filecoin-project/bacalhau/blob/47
 
 This means that storage providers can now bid on jobs they hold the unsealed data for.
 
-## Deterministic verification!
+## Deterministic Verification!
 
 We now have a `--verifier=deterministic` flag that can be passed to Bacalhau jobs. This is a step towards -- and a necessary component of -- the [verification protocol](https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220325#verification-protocol) that we plan to implement in the future.
 
@@ -47,14 +47,14 @@ So, now users can run a job across several nodes and get a level of confidence t
 
 As part of the [future work to prevent Sybil attacks](https://github.com/filecoin-project/bacalhau/issues/68), we will need a way for verification jobs to be checked against a sample of the network which is sampled randomly, i.e. "evenly spread". In order to do this, we are adding a new field to the JobSpec which can be controlled by a `--min-bids` parameter. This parameter in a JobSpec requires the requestor node to wait until this many bids have come in, before issuing bid acceptances to concurrency-many jobs. This is an important step towards being able to dissuade malicious actors on the network.
 
-## Security work
+## Security Work
 
 We have determined two threat models so far: a malicious client spamming the public API of the nodes, which we'll solve with rate limiting at the REST level, and a malicious requestor node (or compute node) spamming the libp2p transport, which we'll solve with rate limiting at the libp2p level.
 
-## What's next
+## What's Next
 
 * Filecoin+ integration
-* Lotus publisher
-* Estuary publisher
+* Lotus publisher (for filecoin writes)
+* Estuary publisher (for filecoin writes via the Estuary gateway)
 
 And then we'll be done with this stage of the project, and moving on to the _Master Plan - Part 2_ 🎉 
