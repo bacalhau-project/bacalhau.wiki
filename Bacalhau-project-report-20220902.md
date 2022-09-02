@@ -53,7 +53,7 @@ We are excited to welcome Prash and Simon to the team, welcome! 🎉
 
 ## Threads of work
 
-We have planned an allocation of work across the team in various threads:
+We have planned an allocation of work across the (now 7+ person) engineering team in various threads:
 
 * Verification protocol & marketplace
 * Smart Contract → Consensus
