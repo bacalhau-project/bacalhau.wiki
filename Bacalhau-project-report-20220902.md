@@ -4,7 +4,7 @@
 
 We now have publishers for Filecoin and Estuary. This means that a properly configured Bacalhau server can publish jobs (when requested) to these backends for long-term storage/backup of results.
 
-This means a properly configured Service Provider will be able to read from unsealed copies of Filecoin data using the [filecoin unsealed storage driver (read side)](https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220830#filecoin-support---read-side) and persist the result back to Filecoin using the Filecoin (lotus) publisher (write side)!
+This means a properly configured Service Provider will be able to read from unsealed copies of Filecoin data using the [filecoin unsealed storage driver (read side)](https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220830#filecoin-support---read-side) and persist the result back to Filecoin using the Filecoin Lotus publisher (write side)!
 
 ## Filecoin+ APIs and Dashboard
 
