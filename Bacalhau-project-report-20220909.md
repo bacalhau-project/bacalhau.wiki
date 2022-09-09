@@ -53,3 +53,9 @@ We are working on improving various user experience issues, including making `ba
 We now have the Grafana dashboard showing rate of change of number of jobs run on the network, so we can see activity on the network in real-time:
 
 ![image](https://user-images.githubusercontent.com/264658/189373683-808bd2bc-ea72-420c-a598-80659a8a6599.png)
+
+# What's next?
+
+* Improved docs, UX, onboarding
+* Early prototype of the verification simulator
+* Dev tooling to integrate EVM smart contracts
