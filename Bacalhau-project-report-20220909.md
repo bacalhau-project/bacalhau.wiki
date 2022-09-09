@@ -5,11 +5,11 @@ There are two major efforts that we did design & planning work on this week:
 * prototyping the future verification protocol
 * replacing the transport with a smart contract
 
-## Verification protocol ✔️
+## Verification protocol simulator ✔️
 
 Our next big project is to build our own simulation of a possible universe of bacalhau nodes with wallets. The goal is to introduce a bad actor and reliably see their wallet balance go to zero. We plan to have excellent visualization tools of the simulation, and debugging tools that can trace the path of a single message.
 
-There will be a central in-memory API which acts as a message bus and wallet balances, and multiple competing clients, acting as nodes, trying to trick eachother into losing money. The central API server would eventually be the smart contract, and the nodes real executors, but for now we will fake everything so that we can quickly and easily simulate the system. The goal is not to write any tests but to have a system we can rapidly experiment with. The competing clients can collude with eachother in groups, and we should set up scenarios via the clients being driven by cli instantiations and scripting those. We will version controlling the scenarios we're running and keeping an experiment log. The goal of the different client groups should be to be self interested (game theoretic) agents.
+There will be a central in-memory API which acts as a message bus and wallet balances, and multiple competing clients, acting as nodes, trying to trick eachother into losing money. The central API server would eventually be the smart contract, and the nodes real executors, but for now we will fake everything so that we can quickly and easily simulate the system. The goal is not to write any tests yet but to have a system we can rapidly experiment with to run simulations and observe the results. The competing clients can collude with eachother in groups, and we should set up scenarios via the clients being driven by cli instantiations and scripting those. We will version controlling the scenarios we're running and keeping an experiment log. The goal of the different client groups should be to be self interested (game theoretic) agents.
 
 
 ## Smart contract 💊
