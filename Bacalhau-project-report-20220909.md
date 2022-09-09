@@ -12,13 +12,14 @@ Our next big project is to build our own simulation of a possible universe of ba
 There will be a central in-memory API which acts as a message bus and wallet balances, and multiple competing clients, acting as nodes, trying to trick eachother into losing money. The central API server would eventually be the smart contract, and the nodes real executors, but for now we will fake everything so that we can quickly and easily simulate the system. The goal is not to write any tests but to have a system we can rapidly experiment with. The competing clients can collude with eachother in groups, and we should set up scenarios via the clients being driven by cli instantiations and scripting those. We will version controlling the scenarios we're running and keeping an experiment log. The goal of the different client groups should be to be self interested (game theoretic) agents.
 
 
-## Documentation 📖
-
-Kai is working on brain-dumping a lot of the knowledge he has in his head into our docs :-)
-
 ## Smart contract 💊
 
 Kai is working on setting up the dev stack for replacing the transport with a smart contract. To begin with, we are going to start developing the smart contract in Solidity, because FVM will support EVM contracts, with Hardhat as a dev stack that will run alongside the existing Bacalhau devstack.
+
+
+# Documentation 📖
+
+Kai is working on brain-dumping a lot of the knowledge he has in his head into our docs :-)
 
 
 # Demos 🎥
