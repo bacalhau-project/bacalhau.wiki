@@ -44,7 +44,7 @@ We are working on deploying 4 large nodes on the production network so that Calt
 
 Prash is getting started (Simon as well soon) and is ramping up quickly - his first task is to get our Lotus support tested against the Filecoin testnet.
 
-## UX 👩‍💻
+# UX 👩‍💻
 
 We are working on improving various user experience issues, including making `bacalhau get` nicer to use.
 
