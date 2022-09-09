@@ -5,7 +5,7 @@ There are two major efforts that we did design & planning work on this week:
 * prototyping the future verification protocol
 * replacing the transport with a smart contract
 
-## Verification protocol simulator ✓
+## Verification protocol simulator ✅
 
 Our next big project is to build our own simulation of a possible universe of bacalhau nodes with wallets. The goal is to introduce a bad actor and reliably see their wallet balance go to zero. We plan to have excellent visualization tools of the simulation, and debugging tools that can trace the path of a single message.
 
