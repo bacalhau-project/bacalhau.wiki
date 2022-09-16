@@ -46,7 +46,7 @@ We then spent cycles figuring out some initial solutions to a puzzle we've had f
 
 These are in addition to the [more engineering focused tasks in the previously published Master Plan - Part 2](https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220722#plan-for-post-october-).
 
-# Docs, simulators & smart contracts
+# Docs, simulators & smart contracts 💊
 
 Work continues in the background on docs, smart contracts and the verification protocol simulator. These are bigger projects and will take a few more weeks to bear fruit.
 
