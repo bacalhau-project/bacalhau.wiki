@@ -44,7 +44,7 @@ We then spent cycles figuring out some initial solutions to a puzzle we've had f
 * _(external-incentives)_ Incentivize service providers to sign up with the promise of future tokens, perhaps a fixed amount per server per month that they connect to the network and keep running.
 * _(centralized)_ Running a centralized, paid compute network is easier than running a decentralized one. Our database could start out as a simple postgres database on GCP to begin with, rather than a blockchain. We can still exercise the verification protocol, allowing arbitrary compute nodes, requestor nodes and clients to show up and attempt to break the protocol, while keeping accounting centralized (initially!). Payments could be handled via the Filecoin network or some other method.
 
-These are in addition to the [more engineering focused tasks in the previously published Master Plan - Part 2](https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220722#plan-for-post-october-)
+These are in addition to the [more engineering focused tasks in the previously published Master Plan - Part 2](https://github.com/filecoin-project/bacalhau/wiki/Bacalhau-project-report-20220722#plan-for-post-october-).
 
 # Docs, simulators & smart contracts
 
