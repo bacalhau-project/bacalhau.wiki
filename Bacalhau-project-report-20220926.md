@@ -33,4 +33,9 @@ We're working on these in the background, more soon!
 
 # What's next? ⏭️
 
+* Improve `bacalhau list` performance in production
+* Fix issues with publishing large datasets
+* Finish several more examples
+* First step towards the simulator completed (first task on https://github.com/filecoin-project/bacalhau/issues/660)
+
 Check the [Kanban Epics, To Do & In Progress column](https://github.com/filecoin-project/bacalhau/projects/7)!
