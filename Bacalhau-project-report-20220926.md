@@ -8,7 +8,7 @@ Simon joined today and already wrote up an excellent doc capturing the meeting w
 
 # Way better docs 📖
 
-Currently in [google docs](https://docs.google.com/document/d/1RFY3WdQPNqzoZF3Co9NN3McRhfOKIUgyn5Qc8GzzlkI/edit), but about to be migrated over onto docs.bacalhau.org, Kai did an amazing job of updating the architecture docs to be fully up-to-date with the latest architecture. Verifiers and Publishers are now fully explained!
+Currently in [google docs](https://docs.google.com/document/d/1RFY3WdQPNqzoZF3Co9NN3McRhfOKIUgyn5Qc8GzzlkI/edit), but about to be migrated over onto [docs.bacalhau.org](https://docs.bacalhau.org/), Kai did an amazing job of updating the architecture docs to be fully up-to-date with the latest architecture. Verifiers and Publishers are now fully explained!
 
 # Better project planning 🏆
 
