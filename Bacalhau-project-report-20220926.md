@@ -27,10 +27,10 @@ We now have a [Bacalhau design docs](https://drive.google.com/drive/u/1/folders/
 
 We are restarting work on the Filecoin+ dashboard to incentivize SPs via Filecoin+ blessed deals for Bacalhau job output data.
 
-# Simulator and smart contract work underway
+# Simulator and smart contract work underway 🚧
 
 We're working on these in the background, more soon!
 
-# What's next?
+# What's next? ⏭️
 
 Check the [Kanban Epics, To Do & In Progress column](https://github.com/filecoin-project/bacalhau/projects/7)!
