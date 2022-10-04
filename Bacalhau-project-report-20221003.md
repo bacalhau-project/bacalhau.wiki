@@ -47,14 +47,10 @@ In particular, the [Surface Ocean CO₂ Atlas (SOCAT)](https://docs.bacalhau.org
 As shown in the above screenshot, we now have a "central API" websocket implementation of a smart contract mock (top right), implementing the Transport interface. This turned out to be the key first step in both the [Smart Contract](https://github.com/filecoin-project/bacalhau/issues/660) and [Simulator](https://github.com/filecoin-project/bacalhau/issues/658) epics.
 
 The current system of writing events to the transport and then applying those events to a) the localdb and then b) the subscribers:
-
-![Simulator design doc](https://user-images.githubusercontent.com/264658/193815938-13ba02c8-4363-43e3-aa1d-e1d2125f8000.png)
-
+![Simulator design doc](https://user-images.githubusercontent.com/264658/193816137-933a33ef-9866-49ad-8e52-fb9272464064.png)
 
 The new system where we are interacting with a smart contract:
-
-![Simulator design doc (1)](https://user-images.githubusercontent.com/264658/193815960-205d62b9-8160-4aa9-beec-1e838cb51fc3.png)
-
+![Simulator design doc (1)](https://user-images.githubusercontent.com/264658/193816153-ec6c469c-2f15-45d4-88cf-a221cd185f41.png)
 
 Now that we have split this out, we can start implementing the simulator by adding in-memory wallet balances to the simulator API. We also see a possible world where we run a centralized accounting system for a distributed computation network, as a step towards a fully distributed system. This should allow us to create incentives and user facing benefits ahead of having a performant smart contract implementation fully implemented. More on this soon in the updated user-facing roadmap...
 
