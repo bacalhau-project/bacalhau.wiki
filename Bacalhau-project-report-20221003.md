@@ -12,7 +12,7 @@ Technical details:
 * Changed List endpoint return type `map[string]model.Job` -> `[]model.JobWithInfo`. Basically `JobWithInfo` embeds `Job` and `JobState`.
 * `JobQuery` in `localdb` includes new options for fine-grained querying e.g. `ClientID`, `Limit`, `SortBy`, etc.
 
-This also paves the way for persistence, where the nodes remember their jobs on restart, because the performant backend implementation will be able to efficiently query a large number of 
+This also paves the way for persistence, where the nodes remember their jobs on restart, because the performant backend implementation will be able to efficiently query a large number of jobs.
 
 # Other nice UX improvements 👩‍💻
 
