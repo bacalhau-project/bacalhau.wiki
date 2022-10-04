@@ -89,5 +89,5 @@ At this stage I'm OK with the network having outages, they are excellent ways to
 * Native WASM prototype executor
 * State machines in requestor node for retries/resilience
 * `bacalhau cat` to get a specific file out of a large results set
-* expanding prod network to include huge nodes
+* expanding prod network to include huge nodes, testing & refining SP onboarding docs as a result
 * other bugfixes
