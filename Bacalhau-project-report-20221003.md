@@ -1,4 +1,4 @@
-# List performance now great!
+# List performance now great! 🚀
 
 <img width="1023" alt="Screenshot 2022-09-29 at 12 51 27" src="https://user-images.githubusercontent.com/264658/193597758-7be71e25-dac3-4cdc-9874-30b42914baae.png">
 
@@ -14,7 +14,7 @@ Technical details:
 
 This also paves the way for persistence, where the nodes remember their jobs on restart, because the performant backend implementation will be able to efficiently query a large number of 
 
-# Other nice UX improvements
+# Other nice UX improvements 👩‍💻
 
 Mainly due to Dave, thanks Dave!
 
@@ -27,7 +27,7 @@ Mainly due to Dave, thanks Dave!
 * Lots of fixing variable names - please don't use a variable name the same as an imported module
 * Merged job spec and job deal for most commands where it makes sense (one less parameter, one less return).
 
-# Examples
+# Examples 📖
 
 We now have a total of four examples which have been recast into the new notebook format, which means you can run them interactively online in Colab!
 
@@ -36,11 +36,11 @@ We now have a total of four examples which have been recast into the new noteboo
 * [Parallel Video Resizing via File Sharding](https://docs.bacalhau.org/examples/data-engineering/simple-parallel-workloads/)
 * [Oceanography - Data Conversion](https://docs.bacalhau.org/examples/data-engineering/oceanography-conversion/)
 
-# New oceanography example
+# New oceanography example 🌊
 
 In particular, the [Surface Ocean CO₂ Atlas (SOCAT)](https://docs.bacalhau.org/examples/data-engineering/oceanography-conversion/) example is a brilliant example of using Bacalhau for a real scientific workload!
 
-# Progress on smart contract & simulator
+# Progress on smart contract & simulator 📜
 
 ![image (15)](https://user-images.githubusercontent.com/264658/193790442-3ed9e5b9-1770-4412-bf44-bb8e9263f450.png)
 
@@ -50,13 +50,13 @@ Now that we have split this out, we can start implementing the simulator by addi
 
 # Team onboarding and ramping up ❤️
 
-* I'm really proud of Enrico for landing his first major backend change.
+* I'm really proud of Enrico for landing his first major backend change. Enrico is also taking responsibility for the DAG work on the roadmap since it aligns with his skill set as a data engineer & data scientist.
 * Simon is ramping up really effectively and has already done a major design cycle and is onto prototyping WASM work.
 * Will has already PR'd his first example and has provided valuable user feedback with fresh eyes.
 
 I'm excited to be working with such a productive team!
 
-# FIL+ design
+# FIL+ design 👀
 
 * write the block explorer server so we have a server than can answer "is this CID a fil+ CID"
   * this will be a long running service deployed with Terraform but separately to our prod cluster
@@ -75,7 +75,13 @@ I'm excited to be working with such a productive team!
     * dashboard that let's the notaries accept or reject
     * if accepted - trigger the "notary providing datacap"  so the publisher (a.k.a compute node) is given the datacap
 
-# What's next?
+# Another outage, and learnings from it 🔥
+
+We had an outage yesterday which Walid dealt with excellently, [incident report here](https://hackmd.io/@R7JXlg2aSYac-l8vUE4NbA/BJeua3_fs/edit).
+
+At this stage I'm OK with the network having outages, they are excellent ways to learn and improve the quality of the software. Forged in the fires of production and all that.
+
+# What's next? ⏭️
 
 * FIL+! FIL+! FIL+!
 * Wallet balances in the simulator
