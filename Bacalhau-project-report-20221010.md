@@ -59,7 +59,7 @@ Enrico has stepped up to drive our work on DAGs - and design work is underway, i
 We've had a kickoff meeting and a design doc is due to drop this week!
 
 
-# Usability UX
+# Usability UX 👩‍💻
 
 Dave has done an amazing job making the UX of the CLI much nicer for end-user humans:
 
