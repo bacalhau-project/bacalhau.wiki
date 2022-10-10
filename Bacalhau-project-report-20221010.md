@@ -19,7 +19,7 @@ We also have notes in an early design doc [here](https://hackmd.io/tb6-3tmzSX6LM
 
 # Raw WASM sees the light of day! 🌅
 
-A [still more glorious dawn awaits](https://www.youtube.com/watch?v=zSgiXGELjbc) for our raw WASM support. The very earliest version is now usable on our production network!
+A [still more glorious dawn awaits](https://www.youtube.com/watch?v=zSgiXGELjbc) for our raw WASM support. The very earliest version is now usable on our production network, thanks to hard work from Simon!
 
 You can now run:
 ```
