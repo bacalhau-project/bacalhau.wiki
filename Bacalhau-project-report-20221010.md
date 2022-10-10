@@ -39,7 +39,7 @@ from a directory where you have a copy of `easter.wasm` from [this pull request]
 [...]
 ```
 
-This wasm program calculates the date of Easter 2022, according to the [Anonymous Gregorian algorithm](https://en.wikipedia.org/wiki/Date_of_Easter#Anonymous_Gregorian_algorithm). It returns a single uint32, which in turn is returned to the user as the exit code of the process in `bacalhau describe`.
+This wasm program calculates the date of Easter 2022, according to the [Anonymous Gregorian algorithm](https://en.wikipedia.org/wiki/Date_of_Easter#Anonymous_Gregorian_algorithm). It returns a single uint32, which in turn is returned to the user as the exit code of the process in `bacalhau describe`. Just as a starting point!
 
 So far we only support nullary functions that return a single uint32. The supported WASM is required to be very simple:
 
