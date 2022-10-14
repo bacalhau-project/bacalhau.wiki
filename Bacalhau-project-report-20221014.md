@@ -8,11 +8,14 @@ Here's a sneak peak (clearer diagram coming soon 😂)!
 
 ![image](https://user-images.githubusercontent.com/264658/195889894-cb2ab0e1-76fa-4e74-912c-3464883f6b2c.png)
 
-
 Kai has also been a prolific bug-fixer this week, nailing:
 * fixed [wait flags bug](https://github.com/filecoin-project/bacalhau/pull/869)
 * fixed [publish on error bug](https://github.com/filecoin-project/bacalhau/pull/864)
 * fixing [downloading urls in parallel with backoff/retry](https://github.com/filecoin-project/bacalhau/tree/411-parallel-flaky-url-downloads)
+
+We also have a bit of a mad idea, -- which is that if the SPs are gonna get paid extra to run Bacalhau jobs via FIL+, what if we set up profit sharing between them and the users? Imagine if we were the cloud that paid _you_ to run jobs that are good for humanity.
+
+It would incentivise users to come up with jobs that get blessed. Which the SPs would like because it would generate more data. Users show up and do useful work on public data and get FIL magically deposited in their wallet. Let us know what you think!
 
 # Lotus now running with Devstack 🪷
 
