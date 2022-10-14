@@ -48,11 +48,13 @@ where `QmeVbdq3vx4P8LJMWmjPaYAzxjMg6nNNJdw9rYFrMvqqy1` is the CID from step 1.
 
 We had a lot of regressions on the Examples pipeline as a result of some (great!) UX changes. These are now green again thanks to a heroic effort from Phil!
 
-He also fixed a URL downloading bug, sped up the tests, and landed [docs for Stable Diffusion]!
+He also fixed a URL downloading bug, sped up the tests, and landed [docs for Stable Diffusion](https://docs.bacalhau.org/examples/model-inference/stable-diffusion-cpu/)!
 
 ![image](https://user-images.githubusercontent.com/264658/195887425-31b683fa-423c-4cff-98a1-c2659014a28c.png)
 
 CoD in space!! 🚀 😁 
+
+There are also several new examples in the docs site, nice work Vedant and Phil!
 
 # Job Pipelining 👷
 
