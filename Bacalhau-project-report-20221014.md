@@ -13,7 +13,7 @@ Kai has also been a prolific bug-fixer this week, nailing:
 
 Will has landed his first major contribution to the core codebase with a change that includes Lotus in the Bacalhau devstack. This will be extremely valuable as we deepen our Filecoin integration going forwards.
 
-# Supporting inputs and outputs with WASM jobs that use WASI 🌅
+# Inputs and outputs with WASM & WASI 🌅
 
 WebAssembly System Interface (WASI) specifies a standard set of syscalls that act as a target for other programs. It is only in preview (and in fact is being rewritten) but is currently the state of the art in terms of running arbitrary code as WASM.
 
