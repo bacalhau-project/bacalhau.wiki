@@ -4,6 +4,11 @@ Amazing progress by the team this week, feels like we are really rolling!
 
 Kai has made significant progess discussing FIL+ integration with the community and now has a concrete design in his head, which will soon be written up! This has been a non-trivial undertaking to figure out a path forwards, so great work on that Kai!
 
+Here's a sneak peak (clearer diagram coming soon 😂)!
+
+![image](https://user-images.githubusercontent.com/264658/195889894-cb2ab0e1-76fa-4e74-912c-3464883f6b2c.png)
+
+
 Kai has also been a prolific bug-fixer this week, nailing:
 * fixed [wait flags bug](https://github.com/filecoin-project/bacalhau/pull/869)
 * fixed [publish on error bug](https://github.com/filecoin-project/bacalhau/pull/864)
