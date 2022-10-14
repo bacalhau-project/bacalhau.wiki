@@ -62,13 +62,12 @@ What's more, we've settled on starting work to prototype Bacalhau-Airflow integr
 
 Enrico is also hacking away at getting our OVH machines online, and has updated our [Service Provider docs](https://docs.bacalhau.org/running-node/). If you're a Service Provider, interested in becoming a Compute Provider, please give them a try and give us feedback on #bacalhau on the Filecoin Slack!!
 
-# Reliability and scalability design docs
+# Reliability and scalability design docs 📖
 
 Walid shipped these design docs:
 
-A design proposal to improve the network's reliability and scalability by moving most of the communication, and specially deal negotiation, from GossipSub to direct calls. I've also documented how will that look like after smart contract integration: https://www.notion.so/pl-strflt/Bacalhau-Orchestration-8cf6f483414c4457954b5abfcc4bf509
-
-How different service providers can structure their compute network based on the proposed changes: https://www.notion.so/pl-strflt/Bacalhau-Service-Provider-Architecture-5796060c8ac94576ba2c83e153793528
+* A design proposal to improve the network's reliability and scalability by moving most of the communication, and specially deal negotiation, from GossipSub to direct calls. I've also documented how will that look like after smart contract integration: https://www.notion.so/pl-strflt/Bacalhau-Orchestration-8cf6f483414c4457954b5abfcc4bf509
+* How different service providers can structure their compute network based on the proposed changes: https://www.notion.so/pl-strflt/Bacalhau-Service-Provider-Architecture-5796060c8ac94576ba2c83e153793528
 
 # What's next? ⏭️
 
