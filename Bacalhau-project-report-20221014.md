@@ -57,4 +57,4 @@ Enrico is also hacking away at getting our OVH machines online, and has updated 
 
 Next week is our final push on UX polish and examples before the [Lisbon CoD summit](https://www.codsummit.io/) -- so it will be all hands on deck for that.
 
-There might also be some cool new demos ready in time for that ;-)
+There might also be some cool new demos ready in time for that 😉 
